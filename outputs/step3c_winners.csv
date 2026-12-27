@@ -1,0 +1,7 @@
+commodity,horizon,winner,pinball_loss,coverage_pct,skill_vs_best_bench_pct
+crude_oil,1,model_AC,2.201,80.2,3.4
+crude_oil,3,hist,4.565,77.0,0.0
+crude_oil,6,hist,5.993,78.7,0.0
+palm_oil,1,model_AC,1.465,79.2,2.3
+palm_oil,3,seasonal,3.029,80.5,0.0
+palm_oil,6,seasonal,4.3,85.8,0.0

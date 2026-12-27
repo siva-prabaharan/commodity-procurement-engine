@@ -1,0 +1,37 @@
+commodity,storage_pct,strategy,avg_cost,saving_vs_monthly_pct,worst_5pct_month,worst_12m_avg
+palm_oil,10,Buy every month,905.34,0.0,1267.2,1404.33
+palm_oil,10,Buy 3 months ahead,906.71,-0.15,1309.4,1361.5
+palm_oil,10,Buy 6 months ahead,904.31,0.11,1313.78,1269.41
+palm_oil,10,Buy 12 months ahead,950.76,-5.02,1390.82,1406.65
+palm_oil,10,SMART RULE,894.88,1.16,1198.68,1294.61
+palm_oil,10,Perfect foresight (yardstick),843.3,6.85,1175.52,1171.71
+palm_oil,20,Buy every month,905.34,0.0,1267.2,1404.33
+palm_oil,20,Buy 3 months ahead,914.16,-0.97,1309.4,1372.75
+palm_oil,20,Buy 6 months ahead,922.65,-1.91,1323.56,1295.31
+palm_oil,20,Buy 12 months ahead,992.21,-9.59,1456.99,1468.29
+palm_oil,20,SMART RULE,904.81,0.06,1297.0,1407.88
+palm_oil,20,Perfect foresight (yardstick),856.48,5.4,1182.72,1208.04
+palm_oil,30,Buy every month,905.34,0.0,1267.2,1404.33
+palm_oil,30,Buy 3 months ahead,921.6,-1.8,1309.4,1384.01
+palm_oil,30,Buy 6 months ahead,940.99,-3.94,1336.03,1321.22
+palm_oil,30,Buy 12 months ahead,1033.66,-14.17,1530.29,1529.94
+palm_oil,30,SMART RULE,905.67,-0.04,1309.4,1406.73
+palm_oil,30,Perfect foresight (yardstick),867.58,4.17,1195.49,1243.8
+crude_oil,10,Buy every month,75.69,0.0,108.38,107.19
+crude_oil,10,Buy 3 months ahead,76.65,-1.27,108.45,108.65
+crude_oil,10,Buy 6 months ahead,76.18,-0.64,109.42,109.74
+crude_oil,10,Buy 12 months ahead,76.1,-0.54,111.55,112.01
+crude_oil,10,SMART RULE,75.61,0.11,108.8,108.4
+crude_oil,10,Perfect foresight (yardstick),69.13,8.68,103.02,103.6
+crude_oil,20,Buy every month,75.69,0.0,108.38,107.19
+crude_oil,20,Buy 3 months ahead,77.28,-2.1,108.91,109.55
+crude_oil,20,Buy 6 months ahead,77.73,-2.69,112.31,111.98
+crude_oil,20,Buy 12 months ahead,79.42,-4.93,118.98,116.92
+crude_oil,20,SMART RULE,75.91,-0.28,108.81,108.18
+crude_oil,20,Perfect foresight (yardstick),70.24,7.2,104.67,104.43
+crude_oil,30,Buy every month,75.69,0.0,108.38,107.19
+crude_oil,30,Buy 3 months ahead,77.91,-2.93,110.59,110.44
+crude_oil,30,Buy 6 months ahead,79.27,-4.73,115.71,114.22
+crude_oil,30,Buy 12 months ahead,82.74,-9.32,125.77,121.83
+crude_oil,30,SMART RULE,75.73,-0.05,108.58,108.33
+crude_oil,30,Perfect foresight (yardstick),71.21,5.92,105.2,105.48

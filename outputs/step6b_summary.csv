@@ -1,0 +1,19 @@
+commodity,storage_pct,version,wins_vs_monthly_of_12,avg_saving_pct,lowest_pct,highest_pct
+palm_oil,10,Mix (current),12,0.72,0.13,0.85
+palm_oil,10,All ML,0,-0.55,-1.28,-0.31
+palm_oil,10,All history,12,0.74,0.1,0.88
+palm_oil,20,Mix (current),0,-0.95,-1.34,-0.88
+palm_oil,20,All ML,0,-2.2,-2.72,-2.08
+palm_oil,20,All history,0,-1.01,-1.36,-0.91
+palm_oil,30,Mix (current),0,-1.37,-1.62,-1.3
+palm_oil,30,All ML,0,-1.24,-1.69,-1.15
+palm_oil,30,All history,10,0.0,-0.11,0.02
+crude_oil,10,Mix (current),6,-0.01,-0.08,0.09
+crude_oil,10,All ML,0,-2.14,-2.23,-1.99
+crude_oil,10,All history,0,0.0,0.0,0.0
+crude_oil,20,Mix (current),0,-0.16,-0.18,-0.14
+crude_oil,20,All ML,0,-1.53,-1.57,-1.5
+crude_oil,20,All history,0,0.0,0.0,0.0
+crude_oil,30,Mix (current),12,0.3,0.29,0.31
+crude_oil,30,All ML,0,-1.48,-1.52,-1.44
+crude_oil,30,All history,0,0.0,0.0,0.0

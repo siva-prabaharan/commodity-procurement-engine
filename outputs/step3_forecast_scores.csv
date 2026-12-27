@@ -1,0 +1,13 @@
+commodity,horizon_months,forecaster,pinball_loss,coverage_10_90_pct,avg_range_width_pct,direction_hit_pct,skill_vs_history_pct
+crude_oil,1,hist,2.315,83.7,20.6,55.0,
+crude_oil,1,model,2.271,66.8,16.1,54.5,1.9
+crude_oil,3,hist,4.709,81.0,39.5,54.5,
+crude_oil,3,model,4.816,64.0,26.5,54.5,-2.3
+crude_oil,6,hist,6.286,79.2,54.4,50.3,
+crude_oil,6,model,6.305,63.5,36.4,53.8,-0.3
+palm_oil,1,hist,1.505,80.7,15.3,50.0,
+palm_oil,1,model,1.516,68.3,11.1,53.5,-0.8
+palm_oil,3,hist,3.129,84.0,32.8,48.0,
+palm_oil,3,model,3.508,55.0,21.7,54.5,-12.1
+palm_oil,6,hist,4.622,85.3,47.0,47.7,
+palm_oil,6,model,5.733,49.2,29.1,47.2,-24.0

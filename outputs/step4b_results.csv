@@ -1,0 +1,49 @@
+commodity,storage_pct,strategy,avg_cost,saving_vs_monthly_pct,worst_5pct_month,worst_12m_avg,months_wanting_extra_stock
+palm_oil,10,Buy every month,905.34,0.0,1267.2,1404.33,0
+palm_oil,10,Step 4 rule (reference),894.88,1.16,1198.68,1294.61,70
+palm_oil,10,Combined only,894.17,1.23,1198.68,1294.61,70
+palm_oil,10,Protection 0.25,897.9,0.82,1210.87,1326.06,157
+palm_oil,10,Protection 0.5,936.19,-3.41,1320.0,1477.15,199
+palm_oil,10,Combined + protection 0.25,909.2,-0.43,1238.65,1492.54,157
+palm_oil,10,Combined + protection 0.5,935.7,-3.35,1320.0,1477.15,199
+palm_oil,10,Perfect foresight (yardstick),843.3,6.85,1175.52,1171.71,89
+palm_oil,20,Buy every month,905.34,0.0,1267.2,1404.33,0
+palm_oil,20,Step 4 rule (reference),904.81,0.06,1297.0,1407.88,41
+palm_oil,20,Combined only,902.31,0.34,1297.0,1407.88,41
+palm_oil,20,Protection 0.25,908.87,-0.39,1205.68,1311.17,123
+palm_oil,20,Protection 0.5,949.59,-4.89,1408.47,1540.99,185
+palm_oil,20,Combined + protection 0.25,911.06,-0.63,1208.25,1369.9,123
+palm_oil,20,Combined + protection 0.5,955.83,-5.58,1408.47,1603.52,185
+palm_oil,20,Perfect foresight (yardstick),856.48,5.4,1182.72,1208.04,80
+palm_oil,30,Buy every month,905.34,0.0,1267.2,1404.33,0
+palm_oil,30,Step 4 rule (reference),905.67,-0.04,1309.4,1406.73,22
+palm_oil,30,Combined only,905.67,-0.04,1309.4,1406.73,22
+palm_oil,30,Protection 0.25,916.04,-1.18,1238.5,1390.06,83
+palm_oil,30,Protection 0.5,937.8,-3.58,1283.51,1394.83,156
+palm_oil,30,Combined + protection 0.25,914.41,-1.0,1238.5,1390.06,83
+palm_oil,30,Combined + protection 0.5,950.41,-4.98,1327.27,1589.95,156
+palm_oil,30,Perfect foresight (yardstick),867.58,4.17,1195.49,1243.8,66
+crude_oil,10,Buy every month,75.69,0.0,108.38,107.19,0
+crude_oil,10,Step 4 rule (reference),75.61,0.11,108.8,108.4,91
+crude_oil,10,Combined only,75.65,0.06,108.78,108.4,91
+crude_oil,10,Protection 0.25,77.65,-2.59,112.36,111.66,167
+crude_oil,10,Protection 0.5,78.41,-3.59,112.7,111.66,200
+crude_oil,10,Combined + protection 0.25,77.45,-2.32,112.03,111.66,167
+crude_oil,10,Combined + protection 0.5,78.41,-3.59,112.7,111.66,200
+crude_oil,10,Perfect foresight (yardstick),69.13,8.68,103.02,103.6,103
+crude_oil,20,Buy every month,75.69,0.0,108.38,107.19,0
+crude_oil,20,Step 4 rule (reference),75.91,-0.28,108.81,108.18,63
+crude_oil,20,Combined only,76.38,-0.91,108.81,108.18,63
+crude_oil,20,Protection 0.25,78.61,-3.85,114.66,114.6,136
+crude_oil,20,Protection 0.5,81.36,-7.49,117.21,116.12,195
+crude_oil,20,Combined + protection 0.25,78.55,-3.78,113.49,114.6,136
+crude_oil,20,Combined + protection 0.5,81.36,-7.49,117.21,116.12,195
+crude_oil,20,Perfect foresight (yardstick),70.24,7.2,104.67,104.43,95
+crude_oil,30,Buy every month,75.69,0.0,108.38,107.19,0
+crude_oil,30,Step 4 rule (reference),75.73,-0.05,108.58,108.33,45
+crude_oil,30,Combined only,76.43,-0.97,108.58,108.33,45
+crude_oil,30,Protection 0.25,76.83,-1.51,110.59,109.96,116
+crude_oil,30,Protection 0.5,83.37,-10.15,121.59,120.59,184
+crude_oil,30,Combined + protection 0.25,77.57,-2.48,110.54,109.96,116
+crude_oil,30,Combined + protection 0.5,83.28,-10.03,121.59,120.59,184
+crude_oil,30,Perfect foresight (yardstick),71.21,5.92,105.2,105.48,86

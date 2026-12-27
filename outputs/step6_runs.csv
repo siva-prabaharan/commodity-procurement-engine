@@ -1,0 +1,433 @@
+commodity,storage_pct,start,timing,strategy,avg_cost,saving_pct,worst_year
+palm_oil,10,Jan 2010,old,Step 4 rule,894.882,1.156,1294.614
+palm_oil,10,Jan 2010,old,Caution 0.25,897.902,0.822,1326.056
+palm_oil,10,Jan 2010,old,Perfect foresight,843.49,6.832,1171.71
+palm_oil,10,Jan 2010,new,Step 4 rule,898.005,0.811,1303.448
+palm_oil,10,Jan 2010,new,Caution 0.25,896.917,0.931,1232.399
+palm_oil,10,Jan 2010,new,Perfect foresight,843.49,6.832,1171.71
+palm_oil,10,Feb 2010,old,Step 4 rule,895.199,1.161,1294.614
+palm_oil,10,Feb 2010,old,Caution 0.25,898.116,0.839,1326.056
+palm_oil,10,Feb 2010,old,Perfect foresight,843.552,6.863,1171.71
+palm_oil,10,Feb 2010,new,Step 4 rule,898.337,0.814,1303.448
+palm_oil,10,Feb 2010,new,Caution 0.25,897.243,0.935,1232.399
+palm_oil,10,Feb 2010,new,Perfect foresight,843.552,6.863,1171.71
+palm_oil,10,Mar 2010,old,Step 4 rule,895.523,1.166,1294.614
+palm_oil,10,Mar 2010,old,Caution 0.25,898.982,0.784,1326.056
+palm_oil,10,Mar 2010,old,Perfect foresight,843.865,6.867,1171.71
+palm_oil,10,Mar 2010,new,Step 4 rule,898.677,0.818,1303.448
+palm_oil,10,Mar 2010,new,Caution 0.25,897.839,0.911,1232.399
+palm_oil,10,Mar 2010,new,Perfect foresight,843.865,6.867,1171.71
+palm_oil,10,Apr 2010,old,Step 4 rule,895.65,1.176,1294.614
+palm_oil,10,Apr 2010,old,Caution 0.25,898.978,0.808,1326.056
+palm_oil,10,Apr 2010,old,Perfect foresight,843.77,6.9,1171.71
+palm_oil,10,Apr 2010,new,Step 4 rule,898.707,0.838,1303.448
+palm_oil,10,Apr 2010,new,Caution 0.25,897.572,0.964,1232.399
+palm_oil,10,Apr 2010,new,Perfect foresight,843.77,6.9,1171.71
+palm_oil,10,May 2010,old,Step 4 rule,895.814,1.181,1294.614
+palm_oil,10,May 2010,old,Caution 0.25,899.082,0.821,1326.056
+palm_oil,10,May 2010,old,Perfect foresight,843.673,6.933,1171.71
+palm_oil,10,May 2010,new,Step 4 rule,898.887,0.842,1303.448
+palm_oil,10,May 2010,new,Caution 0.25,897.746,0.968,1232.399
+palm_oil,10,May 2010,new,Perfect foresight,843.673,6.933,1171.71
+palm_oil,10,Jun 2010,old,Step 4 rule,896.02,1.187,1294.614
+palm_oil,10,Jun 2010,old,Caution 0.25,899.122,0.845,1326.056
+palm_oil,10,Jun 2010,old,Perfect foresight,843.616,6.966,1171.71
+palm_oil,10,Jun 2010,new,Step 4 rule,899.108,0.846,1303.448
+palm_oil,10,Jun 2010,new,Caution 0.25,897.962,0.973,1232.399
+palm_oil,10,Jun 2010,new,Perfect foresight,843.616,6.966,1171.71
+palm_oil,10,Jul 2010,old,Step 4 rule,896.375,1.192,1294.614
+palm_oil,10,Jul 2010,old,Caution 0.25,899.493,0.849,1326.056
+palm_oil,10,Jul 2010,old,Perfect foresight,843.995,6.966,1171.71
+palm_oil,10,Jul 2010,new,Step 4 rule,899.479,0.85,1303.448
+palm_oil,10,Jul 2010,new,Caution 0.25,898.327,0.977,1232.399
+palm_oil,10,Jul 2010,new,Perfect foresight,843.995,6.966,1171.71
+palm_oil,10,Aug 2010,old,Step 4 rule,896.643,1.198,1294.614
+palm_oil,10,Aug 2010,old,Caution 0.25,902.191,0.587,1326.056
+palm_oil,10,Aug 2010,old,Perfect foresight,846.352,6.74,1171.71
+palm_oil,10,Aug 2010,new,Step 4 rule,899.762,0.854,1303.448
+palm_oil,10,Aug 2010,new,Caution 0.25,898.604,0.982,1232.399
+palm_oil,10,Aug 2010,new,Perfect foresight,846.352,6.74,1171.71
+palm_oil,10,Sep 2010,old,Step 4 rule,897.765,1.054,1294.614
+palm_oil,10,Sep 2010,old,Caution 0.25,901.905,0.598,1326.056
+palm_oil,10,Sep 2010,old,Perfect foresight,845.851,6.776,1171.71
+palm_oil,10,Sep 2010,new,Step 4 rule,900.901,0.708,1303.448
+palm_oil,10,Sep 2010,new,Caution 0.25,898.3,0.995,1232.399
+palm_oil,10,Sep 2010,new,Perfect foresight,845.851,6.776,1171.71
+palm_oil,10,Oct 2010,old,Step 4 rule,897.501,1.06,1294.614
+palm_oil,10,Oct 2010,old,Caution 0.25,903.476,0.401,1326.056
+palm_oil,10,Oct 2010,old,Perfect foresight,847.133,6.612,1171.71
+palm_oil,10,Oct 2010,new,Step 4 rule,900.653,0.712,1303.448
+palm_oil,10,Oct 2010,new,Caution 0.25,899.853,0.8,1232.399
+palm_oil,10,Oct 2010,new,Perfect foresight,847.133,6.612,1171.71
+palm_oil,10,Nov 2010,old,Step 4 rule,900.257,0.688,1294.614
+palm_oil,10,Nov 2010,old,Caution 0.25,905.385,0.123,1326.056
+palm_oil,10,Nov 2010,old,Perfect foresight,848.75,6.37,1171.71
+palm_oil,10,Nov 2010,new,Step 4 rule,902.548,0.436,1303.448
+palm_oil,10,Nov 2010,new,Caution 0.25,901.743,0.524,1232.399
+palm_oil,10,Nov 2010,new,Perfect foresight,848.75,6.37,1171.71
+palm_oil,10,Dec 2010,old,Step 4 rule,900.918,0.487,1294.614
+palm_oil,10,Dec 2010,old,Caution 0.25,906.718,-0.154,1326.056
+palm_oil,10,Dec 2010,old,Perfect foresight,849.372,6.181,1185.953
+palm_oil,10,Dec 2010,new,Step 4 rule,904.127,0.133,1303.448
+palm_oil,10,Dec 2010,new,Caution 0.25,903.318,0.222,1239.326
+palm_oil,10,Dec 2010,new,Perfect foresight,849.372,6.181,1185.953
+palm_oil,20,Jan 2010,old,Step 4 rule,904.811,0.059,1407.875
+palm_oil,20,Jan 2010,old,Caution 0.25,908.867,-0.389,1311.174
+palm_oil,20,Jan 2010,old,Perfect foresight,856.623,5.382,1208.043
+palm_oil,20,Jan 2010,new,Step 4 rule,913.3,-0.879,1382.375
+palm_oil,20,Jan 2010,new,Caution 0.25,916.678,-1.252,1355.354
+palm_oil,20,Jan 2010,new,Perfect foresight,856.623,5.382,1208.043
+palm_oil,20,Feb 2010,old,Step 4 rule,905.177,0.059,1407.875
+palm_oil,20,Feb 2010,old,Caution 0.25,909.253,-0.391,1311.174
+palm_oil,20,Feb 2010,old,Perfect foresight,856.75,5.406,1208.043
+palm_oil,20,Feb 2010,new,Step 4 rule,913.708,-0.883,1382.375
+palm_oil,20,Feb 2010,new,Caution 0.25,917.102,-1.257,1355.354
+palm_oil,20,Feb 2010,new,Perfect foresight,856.75,5.406,1208.043
+palm_oil,20,Mar 2010,old,Step 4 rule,905.551,0.059,1407.875
+palm_oil,20,Mar 2010,old,Caution 0.25,909.647,-0.393,1311.174
+palm_oil,20,Mar 2010,old,Perfect foresight,857.005,5.417,1208.043
+palm_oil,20,Mar 2010,new,Step 4 rule,914.124,-0.887,1382.375
+palm_oil,20,Mar 2010,new,Caution 0.25,917.535,-1.263,1355.354
+palm_oil,20,Mar 2010,new,Perfect foresight,857.005,5.417,1208.043
+palm_oil,20,Apr 2010,old,Step 4 rule,905.764,0.06,1407.875
+palm_oil,20,Apr 2010,old,Caution 0.25,909.808,-0.387,1311.174
+palm_oil,20,Apr 2010,old,Perfect foresight,856.975,5.443,1208.043
+palm_oil,20,Apr 2010,new,Step 4 rule,914.38,-0.891,1382.375
+palm_oil,20,Apr 2010,new,Caution 0.25,917.552,-1.241,1355.354
+palm_oil,20,Apr 2010,new,Perfect foresight,856.975,5.443,1208.043
+palm_oil,20,May 2010,old,Step 4 rule,905.978,0.06,1407.875
+palm_oil,20,May 2010,old,Caution 0.25,910.044,-0.388,1311.174
+palm_oil,20,May 2010,old,Perfect foresight,856.945,5.469,1208.043
+palm_oil,20,May 2010,new,Step 4 rule,914.638,-0.895,1382.375
+palm_oil,20,May 2010,new,Caution 0.25,917.826,-1.247,1355.354
+palm_oil,20,May 2010,new,Perfect foresight,856.945,5.469,1208.043
+palm_oil,20,Jun 2010,old,Step 4 rule,906.236,0.06,1407.875
+palm_oil,20,Jun 2010,old,Caution 0.25,910.322,-0.39,1311.174
+palm_oil,20,Jun 2010,old,Perfect foresight,856.955,5.495,1208.043
+palm_oil,20,Jun 2010,new,Step 4 rule,914.939,-0.9,1382.375
+palm_oil,20,Jun 2010,new,Caution 0.25,918.144,-1.253,1355.354
+palm_oil,20,Jun 2010,new,Perfect foresight,856.955,5.495,1208.043
+palm_oil,20,Jul 2010,old,Step 4 rule,906.643,0.061,1407.875
+palm_oil,20,Jul 2010,old,Caution 0.25,910.75,-0.392,1311.174
+palm_oil,20,Jul 2010,old,Perfect foresight,857.235,5.507,1208.043
+palm_oil,20,Jul 2010,new,Step 4 rule,915.391,-0.904,1382.375
+palm_oil,20,Jul 2010,new,Caution 0.25,918.611,-1.259,1355.354
+palm_oil,20,Jul 2010,new,Perfect foresight,857.235,5.507,1208.043
+palm_oil,20,Aug 2010,old,Step 4 rule,906.963,0.061,1407.875
+palm_oil,20,Aug 2010,old,Caution 0.25,911.09,-0.394,1311.174
+palm_oil,20,Aug 2010,old,Perfect foresight,859.363,5.306,1208.043
+palm_oil,20,Aug 2010,new,Step 4 rule,915.755,-0.908,1382.375
+palm_oil,20,Aug 2010,new,Caution 0.25,918.992,-1.265,1355.354
+palm_oil,20,Aug 2010,new,Perfect foresight,859.363,5.306,1208.043
+palm_oil,20,Sep 2010,old,Step 4 rule,906.977,0.039,1407.875
+palm_oil,20,Sep 2010,old,Caution 0.25,911.945,-0.509,1311.174
+palm_oil,20,Sep 2010,old,Perfect foresight,858.929,5.334,1208.043
+palm_oil,20,Sep 2010,new,Step 4 rule,915.61,-0.913,1382.375
+palm_oil,20,Sep 2010,new,Caution 0.25,919.887,-1.384,1355.354
+palm_oil,20,Sep 2010,new,Perfect foresight,858.929,5.334,1208.043
+palm_oil,20,Oct 2010,old,Step 4 rule,906.76,0.039,1407.875
+palm_oil,20,Oct 2010,old,Caution 0.25,911.754,-0.512,1311.174
+palm_oil,20,Oct 2010,old,Perfect foresight,860.107,5.182,1208.043
+palm_oil,20,Oct 2010,new,Step 4 rule,915.438,-0.918,1382.375
+palm_oil,20,Oct 2010,new,Caution 0.25,919.737,-1.392,1355.354
+palm_oil,20,Oct 2010,new,Perfect foresight,860.107,5.182,1208.043
+palm_oil,20,Nov 2010,old,Step 4 rule,906.142,0.039,1407.875
+palm_oil,20,Nov 2010,old,Caution 0.25,913.53,-0.776,1311.174
+palm_oil,20,Nov 2010,old,Perfect foresight,861.616,4.951,1208.043
+palm_oil,20,Nov 2010,new,Step 4 rule,916.741,-1.13,1382.375
+palm_oil,20,Nov 2010,new,Caution 0.25,921.555,-1.661,1355.354
+palm_oil,20,Nov 2010,new,Perfect foresight,861.616,4.951,1208.043
+palm_oil,20,Dec 2010,old,Step 4 rule,905.415,-0.01,1407.875
+palm_oil,20,Dec 2010,old,Caution 0.25,914.489,-1.012,1311.174
+palm_oil,20,Dec 2010,old,Perfect foresight,861.756,4.813,1208.043
+palm_oil,20,Dec 2010,new,Step 4 rule,917.5,-1.344,1382.375
+palm_oil,20,Dec 2010,new,Caution 0.25,922.496,-1.896,1355.354
+palm_oil,20,Dec 2010,new,Perfect foresight,861.756,4.813,1208.043
+palm_oil,30,Jan 2010,old,Step 4 rule,905.666,-0.035,1406.727
+palm_oil,30,Jan 2010,old,Caution 0.25,916.045,-1.182,1390.065
+palm_oil,30,Jan 2010,old,Perfect foresight,867.672,4.161,1243.804
+palm_oil,30,Jan 2010,new,Step 4 rule,917.097,-1.298,1404.333
+palm_oil,30,Jan 2010,new,Caution 0.25,925.393,-2.214,1404.333
+palm_oil,30,Jan 2010,new,Perfect foresight,867.672,4.161,1243.804
+palm_oil,30,Feb 2010,old,Step 4 rule,906.035,-0.036,1406.727
+palm_oil,30,Feb 2010,old,Caution 0.25,916.466,-1.187,1390.065
+palm_oil,30,Feb 2010,old,Perfect foresight,867.854,4.18,1243.804
+palm_oil,30,Feb 2010,new,Step 4 rule,917.523,-1.304,1404.333
+palm_oil,30,Feb 2010,new,Caution 0.25,925.861,-2.225,1404.333
+palm_oil,30,Feb 2010,new,Perfect foresight,867.854,4.18,1243.804
+palm_oil,30,Mar 2010,old,Step 4 rule,906.414,-0.036,1406.727
+palm_oil,30,Mar 2010,old,Caution 0.25,916.896,-1.193,1390.065
+palm_oil,30,Mar 2010,old,Perfect foresight,868.103,4.192,1243.804
+palm_oil,30,Mar 2010,new,Step 4 rule,917.958,-1.31,1404.333
+palm_oil,30,Mar 2010,new,Caution 0.25,926.337,-2.235,1404.333
+palm_oil,30,Mar 2010,new,Perfect foresight,868.103,4.192,1243.804
+palm_oil,30,Apr 2010,old,Step 4 rule,906.631,-0.036,1406.727
+palm_oil,30,Apr 2010,old,Caution 0.25,917.058,-1.186,1390.065
+palm_oil,30,Apr 2010,old,Perfect foresight,868.128,4.212,1243.804
+palm_oil,30,Apr 2010,new,Step 4 rule,918.233,-1.316,1404.333
+palm_oil,30,Apr 2010,new,Caution 0.25,926.654,-2.245,1404.333
+palm_oil,30,Apr 2010,new,Perfect foresight,868.128,4.212,1243.804
+palm_oil,30,May 2010,old,Step 4 rule,906.85,-0.036,1406.727
+palm_oil,30,May 2010,old,Caution 0.25,917.329,-1.192,1390.065
+palm_oil,30,May 2010,old,Perfect foresight,868.154,4.232,1243.804
+palm_oil,30,May 2010,new,Step 4 rule,918.511,-1.322,1404.333
+palm_oil,30,May 2010,new,Caution 0.25,926.974,-2.256,1404.333
+palm_oil,30,May 2010,new,Perfect foresight,868.154,4.232,1243.804
+palm_oil,30,Jun 2010,old,Step 4 rule,907.112,-0.036,1406.727
+palm_oil,30,Jun 2010,old,Caution 0.25,917.644,-1.198,1390.065
+palm_oil,30,Jun 2010,old,Perfect foresight,868.221,4.253,1243.804
+palm_oil,30,Jun 2010,new,Step 4 rule,918.831,-1.329,1404.333
+palm_oil,30,Jun 2010,new,Caution 0.25,927.338,-2.267,1404.333
+palm_oil,30,Jun 2010,new,Perfect foresight,868.221,4.253,1243.804
+palm_oil,30,Jul 2010,old,Step 4 rule,907.523,-0.036,1406.727
+palm_oil,30,Jul 2010,old,Caution 0.25,918.109,-1.203,1390.065
+palm_oil,30,Jul 2010,old,Perfect foresight,868.435,4.272,1243.804
+palm_oil,30,Jul 2010,new,Step 4 rule,919.303,-1.335,1404.333
+palm_oil,30,Jul 2010,new,Caution 0.25,927.852,-2.277,1404.333
+palm_oil,30,Jul 2010,new,Perfect foresight,868.435,4.272,1243.804
+palm_oil,30,Aug 2010,old,Step 4 rule,907.848,-0.037,1406.727
+palm_oil,30,Aug 2010,old,Caution 0.25,918.488,-1.209,1390.065
+palm_oil,30,Aug 2010,old,Perfect foresight,870.324,4.098,1243.804
+palm_oil,30,Aug 2010,new,Step 4 rule,919.687,-1.341,1404.333
+palm_oil,30,Aug 2010,new,Caution 0.25,928.28,-2.288,1404.333
+palm_oil,30,Aug 2010,new,Perfect foresight,870.324,4.098,1243.804
+palm_oil,30,Sep 2010,old,Step 4 rule,907.567,-0.026,1406.727
+palm_oil,30,Sep 2010,old,Caution 0.25,918.629,-1.245,1390.065
+palm_oil,30,Sep 2010,old,Perfect foresight,869.946,4.12,1243.804
+palm_oil,30,Sep 2010,new,Step 4 rule,919.562,-1.348,1404.333
+palm_oil,30,Sep 2010,new,Caution 0.25,928.881,-2.375,1404.333
+palm_oil,30,Sep 2010,new,Perfect foresight,869.946,4.12,1243.804
+palm_oil,30,Oct 2010,old,Step 4 rule,907.353,-0.026,1406.727
+palm_oil,30,Oct 2010,old,Caution 0.25,918.472,-1.252,1390.065
+palm_oil,30,Oct 2010,old,Perfect foresight,871.011,3.98,1243.804
+palm_oil,30,Oct 2010,new,Step 4 rule,919.41,-1.356,1404.333
+palm_oil,30,Oct 2010,new,Caution 0.25,928.777,-2.388,1404.333
+palm_oil,30,Oct 2010,new,Perfect foresight,871.011,3.98,1243.804
+palm_oil,30,Nov 2010,old,Step 4 rule,906.738,-0.027,1406.727
+palm_oil,30,Nov 2010,old,Caution 0.25,920.267,-1.519,1390.065
+palm_oil,30,Nov 2010,old,Perfect foresight,872.389,3.763,1243.804
+palm_oil,30,Nov 2010,new,Step 4 rule,921.128,-1.614,1404.333
+palm_oil,30,Nov 2010,new,Caution 0.25,929.999,-2.593,1404.333
+palm_oil,30,Nov 2010,new,Perfect foresight,872.389,3.763,1243.804
+palm_oil,30,Dec 2010,old,Step 4 rule,905.965,-0.07,1406.727
+palm_oil,30,Dec 2010,old,Caution 0.25,919.972,-1.617,1390.065
+palm_oil,30,Dec 2010,old,Perfect foresight,872.266,3.652,1243.804
+palm_oil,30,Dec 2010,new,Step 4 rule,920.035,-1.624,1404.333
+palm_oil,30,Dec 2010,new,Caution 0.25,930.532,-2.784,1404.333
+palm_oil,30,Dec 2010,new,Perfect foresight,872.266,3.652,1243.804
+crude_oil,10,Jan 2010,old,Step 4 rule,75.61,0.108,108.403
+crude_oil,10,Jan 2010,old,Caution 0.25,77.65,-2.587,111.658
+crude_oil,10,Jan 2010,old,Perfect foresight,69.422,8.284,103.6
+crude_oil,10,Jan 2010,new,Step 4 rule,75.749,-0.076,109.151
+crude_oil,10,Jan 2010,new,Caution 0.25,77.611,-2.535,112.027
+crude_oil,10,Jan 2010,new,Perfect foresight,69.422,8.284,103.6
+crude_oil,10,Feb 2010,old,Step 4 rule,75.588,0.128,108.403
+crude_oil,10,Feb 2010,old,Caution 0.25,77.579,-2.503,111.658
+crude_oil,10,Feb 2010,old,Perfect foresight,69.384,8.325,103.6
+crude_oil,10,Feb 2010,new,Step 4 rule,75.743,-0.076,109.151
+crude_oil,10,Feb 2010,new,Caution 0.25,77.614,-2.548,112.027
+crude_oil,10,Feb 2010,new,Perfect foresight,69.384,8.325,103.6
+crude_oil,10,Mar 2010,old,Step 4 rule,75.611,0.103,108.403
+crude_oil,10,Mar 2010,old,Caution 0.25,77.691,-2.645,111.658
+crude_oil,10,Mar 2010,old,Perfect foresight,69.396,8.315,103.6
+crude_oil,10,Mar 2010,new,Step 4 rule,75.747,-0.076,109.151
+crude_oil,10,Mar 2010,new,Caution 0.25,77.726,-2.69,112.027
+crude_oil,10,Mar 2010,new,Perfect foresight,69.396,8.315,103.6
+crude_oil,10,Apr 2010,old,Step 4 rule,75.593,0.104,108.403
+crude_oil,10,Apr 2010,old,Caution 0.25,77.791,-2.801,111.658
+crude_oil,10,Apr 2010,old,Perfect foresight,69.368,8.331,103.6
+crude_oil,10,Apr 2010,new,Step 4 rule,75.73,-0.077,109.151
+crude_oil,10,Apr 2010,new,Caution 0.25,77.826,-2.847,112.027
+crude_oil,10,Apr 2010,new,Perfect foresight,69.368,8.331,103.6
+crude_oil,10,May 2010,old,Step 4 rule,75.55,0.104,108.403
+crude_oil,10,May 2010,old,Caution 0.25,77.491,-2.462,111.658
+crude_oil,10,May 2010,old,Perfect foresight,69.293,8.377,103.6
+crude_oil,10,May 2010,new,Step 4 rule,75.593,0.047,109.151
+crude_oil,10,May 2010,new,Caution 0.25,77.557,-2.549,112.027
+crude_oil,10,May 2010,new,Perfect foresight,69.293,8.377,103.6
+crude_oil,10,Jun 2010,old,Step 4 rule,75.549,0.105,108.403
+crude_oil,10,Jun 2010,old,Caution 0.25,77.5,-2.475,111.658
+crude_oil,10,Jun 2010,old,Perfect foresight,69.261,8.42,103.6
+crude_oil,10,Jun 2010,new,Step 4 rule,75.562,0.088,109.151
+crude_oil,10,Jun 2010,new,Caution 0.25,77.528,-2.511,112.027
+crude_oil,10,Jun 2010,new,Perfect foresight,69.261,8.42,103.6
+crude_oil,10,Jul 2010,old,Step 4 rule,75.55,0.11,108.403
+crude_oil,10,Jul 2010,old,Caution 0.25,77.496,-2.463,111.658
+crude_oil,10,Jul 2010,old,Perfect foresight,69.234,8.462,103.6
+crude_oil,10,Jul 2010,new,Step 4 rule,75.606,0.037,109.151
+crude_oil,10,Jul 2010,new,Caution 0.25,77.524,-2.499,112.027
+crude_oil,10,Jul 2010,new,Perfect foresight,69.234,8.462,103.6
+crude_oil,10,Aug 2010,old,Step 4 rule,75.559,0.105,108.403
+crude_oil,10,Aug 2010,old,Caution 0.25,77.526,-2.495,111.658
+crude_oil,10,Aug 2010,old,Perfect foresight,69.215,8.493,103.6
+crude_oil,10,Aug 2010,new,Step 4 rule,75.611,0.037,109.151
+crude_oil,10,Aug 2010,new,Caution 0.25,77.547,-2.523,112.027
+crude_oil,10,Aug 2010,new,Perfect foresight,69.215,8.493,103.6
+crude_oil,10,Sep 2010,old,Step 4 rule,75.558,0.106,108.403
+crude_oil,10,Sep 2010,old,Caution 0.25,77.527,-2.497,111.658
+crude_oil,10,Sep 2010,old,Perfect foresight,69.181,8.537,103.6
+crude_oil,10,Sep 2010,new,Step 4 rule,75.61,0.037,109.151
+crude_oil,10,Sep 2010,new,Caution 0.25,77.556,-2.536,112.027
+crude_oil,10,Sep 2010,new,Perfect foresight,69.181,8.537,103.6
+crude_oil,10,Oct 2010,old,Step 4 rule,75.555,0.106,108.403
+crude_oil,10,Oct 2010,old,Caution 0.25,77.665,-2.683,111.658
+crude_oil,10,Oct 2010,old,Perfect foresight,69.276,8.409,103.6
+crude_oil,10,Oct 2010,new,Step 4 rule,75.607,0.037,109.151
+crude_oil,10,Oct 2010,new,Caution 0.25,77.694,-2.721,112.027
+crude_oil,10,Oct 2010,new,Perfect foresight,69.276,8.409,103.6
+crude_oil,10,Nov 2010,old,Step 4 rule,75.57,0.045,108.403
+crude_oil,10,Nov 2010,old,Caution 0.25,77.801,-2.905,111.658
+crude_oil,10,Nov 2010,old,Perfect foresight,69.267,8.381,103.6
+crude_oil,10,Nov 2010,new,Step 4 rule,75.623,-0.024,109.151
+crude_oil,10,Nov 2010,new,Caution 0.25,77.729,-2.811,112.027
+crude_oil,10,Nov 2010,new,Perfect foresight,69.267,8.381,103.6
+crude_oil,10,Dec 2010,old,Step 4 rule,75.524,0.045,108.403
+crude_oil,10,Dec 2010,old,Caution 0.25,77.766,-2.922,111.658
+crude_oil,10,Dec 2010,old,Perfect foresight,69.315,8.262,103.6
+crude_oil,10,Dec 2010,new,Step 4 rule,75.576,-0.025,109.151
+crude_oil,10,Dec 2010,new,Caution 0.25,77.821,-2.996,112.027
+crude_oil,10,Dec 2010,new,Perfect foresight,69.315,8.262,103.6
+crude_oil,20,Jan 2010,old,Step 4 rule,75.906,-0.283,108.182
+crude_oil,20,Jan 2010,old,Caution 0.25,78.607,-3.851,114.603
+crude_oil,20,Jan 2010,old,Perfect foresight,70.508,6.849,104.432
+crude_oil,20,Jan 2010,new,Step 4 rule,75.829,-0.181,107.192
+crude_oil,20,Jan 2010,new,Caution 0.25,77.469,-2.347,112.067
+crude_oil,20,Jan 2010,new,Perfect foresight,70.508,6.849,104.432
+crude_oil,20,Feb 2010,old,Step 4 rule,75.9,-0.285,108.182
+crude_oil,20,Feb 2010,old,Caution 0.25,78.56,-3.799,114.603
+crude_oil,20,Feb 2010,old,Perfect foresight,70.475,6.883,104.432
+crude_oil,20,Feb 2010,new,Step 4 rule,75.823,-0.182,107.192
+crude_oil,20,Feb 2010,new,Caution 0.25,77.47,-2.359,112.067
+crude_oil,20,Feb 2010,new,Perfect foresight,70.475,6.883,104.432
+crude_oil,20,Mar 2010,old,Step 4 rule,75.906,-0.286,108.182
+crude_oil,20,Mar 2010,old,Caution 0.25,78.646,-3.906,114.603
+crude_oil,20,Mar 2010,old,Perfect foresight,70.487,6.874,104.432
+crude_oil,20,Mar 2010,new,Step 4 rule,75.828,-0.182,107.192
+crude_oil,20,Mar 2010,new,Caution 0.25,77.484,-2.37,112.067
+crude_oil,20,Mar 2010,new,Perfect foresight,70.487,6.874,104.432
+crude_oil,20,Apr 2010,old,Step 4 rule,75.889,-0.287,108.182
+crude_oil,20,Apr 2010,old,Caution 0.25,78.543,-3.795,114.603
+crude_oil,20,Apr 2010,old,Perfect foresight,70.46,6.886,104.432
+crude_oil,20,Apr 2010,new,Step 4 rule,75.81,-0.183,107.192
+crude_oil,20,Apr 2010,new,Caution 0.25,77.475,-2.383,112.067
+crude_oil,20,Apr 2010,new,Perfect foresight,70.46,6.886,104.432
+crude_oil,20,May 2010,old,Step 4 rule,75.847,-0.289,108.182
+crude_oil,20,May 2010,old,Caution 0.25,78.515,-3.816,114.603
+crude_oil,20,May 2010,old,Perfect foresight,70.391,6.925,104.432
+crude_oil,20,May 2010,new,Step 4 rule,75.768,-0.184,107.192
+crude_oil,20,May 2010,new,Caution 0.25,77.34,-2.262,112.067
+crude_oil,20,May 2010,new,Perfect foresight,70.391,6.925,104.432
+crude_oil,20,Jun 2010,old,Step 4 rule,75.848,-0.29,108.182
+crude_oil,20,Jun 2010,old,Caution 0.25,78.529,-3.835,114.603
+crude_oil,20,Jun 2010,old,Perfect foresight,70.365,6.96,104.432
+crude_oil,20,Jun 2010,new,Step 4 rule,75.747,-0.156,107.192
+crude_oil,20,Jun 2010,new,Caution 0.25,77.304,-2.215,112.067
+crude_oil,20,Jun 2010,new,Perfect foresight,70.365,6.96,104.432
+crude_oil,20,Jul 2010,old,Step 4 rule,75.854,-0.292,108.182
+crude_oil,20,Jul 2010,old,Caution 0.25,78.521,-3.818,114.603
+crude_oil,20,Jul 2010,old,Perfect foresight,70.343,6.995,104.432
+crude_oil,20,Jul 2010,new,Step 4 rule,75.738,-0.139,107.192
+crude_oil,20,Jul 2010,new,Caution 0.25,77.268,-2.162,112.067
+crude_oil,20,Jul 2010,new,Perfect foresight,70.343,6.995,104.432
+crude_oil,20,Aug 2010,old,Step 4 rule,75.86,-0.293,108.182
+crude_oil,20,Aug 2010,old,Caution 0.25,78.541,-3.837,114.603
+crude_oil,20,Aug 2010,old,Perfect foresight,70.321,7.03,104.432
+crude_oil,20,Aug 2010,new,Step 4 rule,75.744,-0.14,107.192
+crude_oil,20,Aug 2010,new,Caution 0.25,77.282,-2.173,112.067
+crude_oil,20,Aug 2010,new,Perfect foresight,70.321,7.03,104.432
+crude_oil,20,Sep 2010,old,Step 4 rule,75.861,-0.295,108.182
+crude_oil,20,Sep 2010,old,Caution 0.25,78.585,-3.897,114.603
+crude_oil,20,Sep 2010,old,Perfect foresight,70.293,7.066,104.432
+crude_oil,20,Sep 2010,new,Step 4 rule,75.744,-0.14,107.192
+crude_oil,20,Sep 2010,new,Caution 0.25,77.29,-2.184,112.067
+crude_oil,20,Sep 2010,new,Perfect foresight,70.293,7.066,104.432
+crude_oil,20,Oct 2010,old,Step 4 rule,75.86,-0.296,108.182
+crude_oil,20,Oct 2010,old,Caution 0.25,78.598,-3.917,114.603
+crude_oil,20,Oct 2010,old,Perfect foresight,70.38,6.949,104.432
+crude_oil,20,Oct 2010,new,Step 4 rule,75.742,-0.141,107.192
+crude_oil,20,Oct 2010,new,Caution 0.25,77.341,-2.255,112.067
+crude_oil,20,Oct 2010,new,Perfect foresight,70.38,6.949,104.432
+crude_oil,20,Nov 2010,old,Step 4 rule,75.837,-0.308,108.182
+crude_oil,20,Nov 2010,old,Caution 0.25,78.648,-4.026,114.603
+crude_oil,20,Nov 2010,old,Perfect foresight,70.361,6.935,104.432
+crude_oil,20,Nov 2010,new,Step 4 rule,75.711,-0.142,107.192
+crude_oil,20,Nov 2010,new,Caution 0.25,77.384,-2.355,112.067
+crude_oil,20,Nov 2010,new,Perfect foresight,70.361,6.935,104.432
+crude_oil,20,Dec 2010,old,Step 4 rule,75.792,-0.309,108.182
+crude_oil,20,Dec 2010,old,Caution 0.25,78.617,-4.049,114.603
+crude_oil,20,Dec 2010,old,Perfect foresight,70.399,6.828,104.432
+crude_oil,20,Dec 2010,new,Step 4 rule,75.666,-0.143,107.192
+crude_oil,20,Dec 2010,new,Caution 0.25,77.347,-2.368,112.067
+crude_oil,20,Dec 2010,new,Perfect foresight,70.399,6.828,104.432
+crude_oil,30,Jan 2010,old,Step 4 rule,75.73,-0.05,108.326
+crude_oil,30,Jan 2010,old,Caution 0.25,76.833,-1.508,109.958
+crude_oil,30,Jan 2010,old,Perfect foresight,71.439,5.619,105.484
+crude_oil,30,Jan 2010,new,Step 4 rule,75.47,0.294,107.192
+crude_oil,30,Jan 2010,new,Caution 0.25,76.516,-1.089,110.313
+crude_oil,30,Jan 2010,new,Perfect foresight,71.439,5.619,105.484
+crude_oil,30,Feb 2010,old,Step 4 rule,75.723,-0.05,108.326
+crude_oil,30,Feb 2010,old,Caution 0.25,76.811,-1.488,109.958
+crude_oil,30,Feb 2010,old,Perfect foresight,71.411,5.648,105.484
+crude_oil,30,Feb 2010,new,Step 4 rule,75.462,0.295,107.192
+crude_oil,30,Feb 2010,new,Caution 0.25,76.513,-1.094,110.313
+crude_oil,30,Feb 2010,new,Perfect foresight,71.411,5.648,105.484
+crude_oil,30,Mar 2010,old,Step 4 rule,75.728,-0.051,108.326
+crude_oil,30,Mar 2010,old,Caution 0.25,76.834,-1.512,109.958
+crude_oil,30,Mar 2010,old,Perfect foresight,71.421,5.64,105.484
+crude_oil,30,Mar 2010,new,Step 4 rule,75.465,0.297,107.192
+crude_oil,30,Mar 2010,new,Caution 0.25,76.522,-1.099,110.313
+crude_oil,30,Mar 2010,new,Perfect foresight,71.421,5.64,105.484
+crude_oil,30,Apr 2010,old,Step 4 rule,75.71,-0.051,108.326
+crude_oil,30,Apr 2010,old,Caution 0.25,76.822,-1.52,109.958
+crude_oil,30,Apr 2010,old,Perfect foresight,71.396,5.65,105.484
+crude_oil,30,Apr 2010,new,Step 4 rule,75.446,0.298,107.192
+crude_oil,30,Apr 2010,new,Caution 0.25,76.508,-1.105,110.313
+crude_oil,30,Apr 2010,new,Perfect foresight,71.396,5.65,105.484
+crude_oil,30,May 2010,old,Step 4 rule,75.667,-0.051,108.326
+crude_oil,30,May 2010,old,Caution 0.25,76.785,-1.529,109.958
+crude_oil,30,May 2010,old,Perfect foresight,71.332,5.682,105.484
+crude_oil,30,May 2010,new,Step 4 rule,75.402,0.3,107.192
+crude_oil,30,May 2010,new,Caution 0.25,76.469,-1.111,110.313
+crude_oil,30,May 2010,new,Perfect foresight,71.332,5.682,105.484
+crude_oil,30,Jun 2010,old,Step 4 rule,75.668,-0.052,108.326
+crude_oil,30,Jun 2010,old,Caution 0.25,76.791,-1.537,109.958
+crude_oil,30,Jun 2010,old,Perfect foresight,71.31,5.711,105.484
+crude_oil,30,Jun 2010,new,Step 4 rule,75.401,0.302,107.192
+crude_oil,30,Jun 2010,new,Caution 0.25,76.474,-1.117,110.313
+crude_oil,30,Jun 2010,new,Perfect foresight,71.31,5.711,105.484
+crude_oil,30,Jul 2010,old,Step 4 rule,75.673,-0.052,108.326
+crude_oil,30,Jul 2010,old,Caution 0.25,76.791,-1.531,109.958
+crude_oil,30,Jul 2010,old,Perfect foresight,71.293,5.739,105.484
+crude_oil,30,Jul 2010,new,Step 4 rule,75.404,0.303,107.192
+crude_oil,30,Jul 2010,new,Caution 0.25,76.459,-1.092,110.313
+crude_oil,30,Jul 2010,new,Perfect foresight,71.293,5.739,105.484
+crude_oil,30,Aug 2010,old,Step 4 rule,75.675,-0.048,108.326
+crude_oil,30,Aug 2010,old,Caution 0.25,76.788,-1.519,109.958
+crude_oil,30,Aug 2010,old,Perfect foresight,71.276,5.768,105.484
+crude_oil,30,Aug 2010,new,Step 4 rule,75.408,0.305,107.192
+crude_oil,30,Aug 2010,new,Caution 0.25,76.469,-1.097,110.313
+crude_oil,30,Aug 2010,new,Perfect foresight,71.276,5.768,105.484
+crude_oil,30,Sep 2010,old,Step 4 rule,75.674,-0.048,108.326
+crude_oil,30,Sep 2010,old,Caution 0.25,76.793,-1.527,109.958
+crude_oil,30,Sep 2010,old,Perfect foresight,71.253,5.798,105.484
+crude_oil,30,Sep 2010,new,Step 4 rule,75.406,0.306,107.192
+crude_oil,30,Sep 2010,new,Caution 0.25,76.472,-1.103,110.313
+crude_oil,30,Sep 2010,new,Perfect foresight,71.253,5.798,105.484
+crude_oil,30,Oct 2010,old,Step 4 rule,75.672,-0.048,108.326
+crude_oil,30,Oct 2010,old,Caution 0.25,76.797,-1.535,109.958
+crude_oil,30,Oct 2010,old,Perfect foresight,71.33,5.692,105.484
+crude_oil,30,Oct 2010,new,Step 4 rule,75.403,0.308,107.192
+crude_oil,30,Oct 2010,new,Caution 0.25,76.474,-1.109,110.313
+crude_oil,30,Oct 2010,new,Perfect foresight,71.33,5.692,105.484
+crude_oil,30,Nov 2010,old,Step 4 rule,75.641,-0.048,108.326
+crude_oil,30,Nov 2010,old,Caution 0.25,76.775,-1.549,109.958
+crude_oil,30,Nov 2010,old,Perfect foresight,71.3,5.693,105.484
+crude_oil,30,Nov 2010,new,Step 4 rule,75.37,0.31,107.192
+crude_oil,30,Nov 2010,new,Caution 0.25,76.447,-1.115,110.313
+crude_oil,30,Nov 2010,new,Perfect foresight,71.3,5.693,105.484
+crude_oil,30,Dec 2010,old,Step 4 rule,75.595,-0.049,108.326
+crude_oil,30,Dec 2010,old,Caution 0.25,76.735,-1.558,109.958
+crude_oil,30,Dec 2010,old,Perfect foresight,71.326,5.6,105.484
+crude_oil,30,Dec 2010,new,Step 4 rule,75.323,0.311,107.192
+crude_oil,30,Dec 2010,new,Caution 0.25,76.405,-1.121,110.313
+crude_oil,30,Dec 2010,new,Perfect foresight,71.326,5.6,105.484

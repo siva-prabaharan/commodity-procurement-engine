@@ -1,0 +1,361 @@
+commodity,storage_pct,start,candidate,saving_pct
+palm_oil,10,Jan 2024,Mix,1.657
+palm_oil,10,Jan 2024,All history,1.006
+palm_oil,10,Jan 2024,ML (no news),-0.466
+palm_oil,10,Jan 2024,ML + News-H,-0.497
+palm_oil,10,Jan 2024,ML + News-L,0.219
+palm_oil,10,Feb 2024,Mix,1.245
+palm_oil,10,Feb 2024,All history,0.777
+palm_oil,10,Feb 2024,ML (no news),-0.87
+palm_oil,10,Feb 2024,ML + News-H,-0.88
+palm_oil,10,Feb 2024,ML + News-L,-0.227
+palm_oil,10,Mar 2024,Mix,1.276
+palm_oil,10,Mar 2024,All history,0.797
+palm_oil,10,Mar 2024,ML (no news),-0.892
+palm_oil,10,Mar 2024,ML + News-H,-0.902
+palm_oil,10,Mar 2024,ML + News-L,-0.232
+palm_oil,10,Apr 2024,Mix,1.312
+palm_oil,10,Apr 2024,All history,0.819
+palm_oil,10,Apr 2024,ML (no news),-0.917
+palm_oil,10,Apr 2024,ML + News-H,-0.927
+palm_oil,10,Apr 2024,ML + News-L,-0.239
+palm_oil,10,May 2024,Mix,1.35
+palm_oil,10,May 2024,All history,0.843
+palm_oil,10,May 2024,ML (no news),-0.943
+palm_oil,10,May 2024,ML + News-H,-0.954
+palm_oil,10,May 2024,ML + News-L,-0.246
+palm_oil,10,Jun 2024,Mix,1.387
+palm_oil,10,Jun 2024,All history,0.866
+palm_oil,10,Jun 2024,ML (no news),-0.969
+palm_oil,10,Jun 2024,ML + News-H,-1.108
+palm_oil,10,Jun 2024,ML + News-L,-0.253
+palm_oil,10,Jul 2024,Mix,1.426
+palm_oil,10,Jul 2024,All history,0.89
+palm_oil,10,Jul 2024,ML (no news),-1.142
+palm_oil,10,Jul 2024,ML + News-H,-1.385
+palm_oil,10,Jul 2024,ML + News-L,-0.599
+palm_oil,10,Aug 2024,Mix,1.469
+palm_oil,10,Aug 2024,All history,0.917
+palm_oil,10,Aug 2024,ML (no news),-1.682
+palm_oil,10,Aug 2024,ML + News-H,-1.932
+palm_oil,10,Aug 2024,ML + News-L,-0.617
+palm_oil,10,Sep 2024,Mix,0.771
+palm_oil,10,Sep 2024,All history,0.202
+palm_oil,10,Sep 2024,ML (no news),-2.481
+palm_oil,10,Sep 2024,ML + News-H,-2.74
+palm_oil,10,Sep 2024,ML + News-L,-1.382
+palm_oil,10,Oct 2024,Mix,-0.767
+palm_oil,10,Oct 2024,All history,-1.357
+palm_oil,10,Oct 2024,ML (no news),-4.134
+palm_oil,10,Oct 2024,ML + News-H,-4.402
+palm_oil,10,Oct 2024,ML + News-L,-2.996
+palm_oil,10,Nov 2024,Mix,-2.373
+palm_oil,10,Nov 2024,All history,-2.987
+palm_oil,10,Nov 2024,ML (no news),-5.876
+palm_oil,10,Nov 2024,ML + News-H,-6.154
+palm_oil,10,Nov 2024,ML + News-L,-4.692
+palm_oil,10,Dec 2024,Mix,-0.613
+palm_oil,10,Dec 2024,All history,-2.431
+palm_oil,10,Dec 2024,ML (no news),-6.37
+palm_oil,10,Dec 2024,ML + News-H,-6.66
+palm_oil,10,Dec 2024,ML + News-L,-5.131
+palm_oil,20,Jan 2024,Mix,0.219
+palm_oil,20,Jan 2024,All history,0.267
+palm_oil,20,Jan 2024,ML (no news),-2.118
+palm_oil,20,Jan 2024,ML + News-H,-1.867
+palm_oil,20,Jan 2024,ML + News-L,0.435
+palm_oil,20,Feb 2024,Mix,0.032
+palm_oil,20,Feb 2024,All history,0.273
+palm_oil,20,Feb 2024,ML (no news),-2.169
+palm_oil,20,Feb 2024,ML + News-H,-1.911
+palm_oil,20,Feb 2024,ML + News-L,0.445
+palm_oil,20,Mar 2024,Mix,0.032
+palm_oil,20,Mar 2024,All history,0.28
+palm_oil,20,Mar 2024,ML (no news),-2.223
+palm_oil,20,Mar 2024,ML + News-H,-1.959
+palm_oil,20,Mar 2024,ML + News-L,0.456
+palm_oil,20,Apr 2024,Mix,0.033
+palm_oil,20,Apr 2024,All history,0.288
+palm_oil,20,Apr 2024,ML (no news),-2.286
+palm_oil,20,Apr 2024,ML + News-H,-2.014
+palm_oil,20,Apr 2024,ML + News-L,0.469
+palm_oil,20,May 2024,Mix,0.034
+palm_oil,20,May 2024,All history,0.296
+palm_oil,20,May 2024,ML (no news),-2.352
+palm_oil,20,May 2024,ML + News-H,-2.072
+palm_oil,20,May 2024,ML + News-L,0.483
+palm_oil,20,Jun 2024,Mix,0.035
+palm_oil,20,Jun 2024,All history,0.304
+palm_oil,20,Jun 2024,ML (no news),-2.416
+palm_oil,20,Jun 2024,ML + News-H,-2.129
+palm_oil,20,Jun 2024,ML + News-L,0.496
+palm_oil,20,Jul 2024,Mix,0.036
+palm_oil,20,Jul 2024,All history,0.313
+palm_oil,20,Jul 2024,ML (no news),-2.534
+palm_oil,20,Jul 2024,ML + News-H,-2.266
+palm_oil,20,Jul 2024,ML + News-L,0.51
+palm_oil,20,Aug 2024,Mix,0.037
+palm_oil,20,Aug 2024,All history,0.322
+palm_oil,20,Aug 2024,ML (no news),-2.761
+palm_oil,20,Aug 2024,ML + News-H,-2.642
+palm_oil,20,Aug 2024,ML + News-L,0.525
+palm_oil,20,Sep 2024,Mix,0.039
+palm_oil,20,Sep 2024,All history,-1.397
+palm_oil,20,Sep 2024,ML (no news),-3.76
+palm_oil,20,Sep 2024,ML + News-H,-3.352
+palm_oil,20,Sep 2024,ML + News-L,0.301
+palm_oil,20,Oct 2024,Mix,0.04
+palm_oil,20,Oct 2024,All history,-2.273
+palm_oil,20,Oct 2024,ML (no news),-4.743
+palm_oil,20,Oct 2024,ML + News-H,-4.917
+palm_oil,20,Oct 2024,ML + News-L,-1.158
+palm_oil,20,Nov 2024,Mix,-0.522
+palm_oil,20,Nov 2024,All history,-2.364
+palm_oil,20,Nov 2024,ML (no news),-6.371
+palm_oil,20,Nov 2024,ML + News-H,-6.551
+palm_oil,20,Nov 2024,ML + News-L,-1.205
+palm_oil,20,Dec 2024,Mix,-0.546
+palm_oil,20,Dec 2024,All history,-2.472
+palm_oil,20,Dec 2024,ML (no news),-6.704
+palm_oil,20,Dec 2024,ML + News-H,-6.893
+palm_oil,20,Dec 2024,ML + News-L,-1.26
+palm_oil,30,Jan 2024,Mix,0.0
+palm_oil,30,Jan 2024,All history,0.0
+palm_oil,30,Jan 2024,ML (no news),-0.465
+palm_oil,30,Jan 2024,ML + News-H,-1.111
+palm_oil,30,Jan 2024,ML + News-L,0.942
+palm_oil,30,Feb 2024,Mix,0.0
+palm_oil,30,Feb 2024,All history,0.0
+palm_oil,30,Feb 2024,ML (no news),-0.476
+palm_oil,30,Feb 2024,ML + News-H,-1.137
+palm_oil,30,Feb 2024,ML + News-L,0.965
+palm_oil,30,Mar 2024,Mix,0.0
+palm_oil,30,Mar 2024,All history,0.0
+palm_oil,30,Mar 2024,ML (no news),-0.488
+palm_oil,30,Mar 2024,ML + News-H,-1.166
+palm_oil,30,Mar 2024,ML + News-L,0.989
+palm_oil,30,Apr 2024,Mix,0.0
+palm_oil,30,Apr 2024,All history,0.0
+palm_oil,30,Apr 2024,ML (no news),-0.502
+palm_oil,30,Apr 2024,ML + News-H,-1.199
+palm_oil,30,Apr 2024,ML + News-L,1.017
+palm_oil,30,May 2024,Mix,0.0
+palm_oil,30,May 2024,All history,0.0
+palm_oil,30,May 2024,ML (no news),-0.516
+palm_oil,30,May 2024,ML + News-H,-1.233
+palm_oil,30,May 2024,ML + News-L,1.046
+palm_oil,30,Jun 2024,Mix,0.0
+palm_oil,30,Jun 2024,All history,0.0
+palm_oil,30,Jun 2024,ML (no news),-0.53
+palm_oil,30,Jun 2024,ML + News-H,-1.267
+palm_oil,30,Jun 2024,ML + News-L,1.075
+palm_oil,30,Jul 2024,Mix,0.0
+palm_oil,30,Jul 2024,All history,0.0
+palm_oil,30,Jul 2024,ML (no news),-0.545
+palm_oil,30,Jul 2024,ML + News-H,-1.306
+palm_oil,30,Jul 2024,ML + News-L,1.105
+palm_oil,30,Aug 2024,Mix,0.0
+palm_oil,30,Aug 2024,All history,0.0
+palm_oil,30,Aug 2024,ML (no news),-0.562
+palm_oil,30,Aug 2024,ML + News-H,-1.535
+palm_oil,30,Aug 2024,ML + News-L,1.138
+palm_oil,30,Sep 2024,Mix,0.0
+palm_oil,30,Sep 2024,All history,0.0
+palm_oil,30,Sep 2024,ML (no news),-0.769
+palm_oil,30,Sep 2024,ML + News-H,-1.585
+palm_oil,30,Sep 2024,ML + News-L,1.175
+palm_oil,30,Oct 2024,Mix,0.0
+palm_oil,30,Oct 2024,All history,0.0
+palm_oil,30,Oct 2024,ML (no news),-1.535
+palm_oil,30,Oct 2024,ML + News-H,-2.412
+palm_oil,30,Oct 2024,ML + News-L,0.0
+palm_oil,30,Nov 2024,Mix,0.0
+palm_oil,30,Nov 2024,All history,0.0
+palm_oil,30,Nov 2024,ML (no news),-1.596
+palm_oil,30,Nov 2024,ML + News-H,-1.671
+palm_oil,30,Nov 2024,ML + News-L,0.0
+palm_oil,30,Dec 2024,Mix,0.0
+palm_oil,30,Dec 2024,All history,0.0
+palm_oil,30,Dec 2024,ML (no news),-1.669
+palm_oil,30,Dec 2024,ML + News-H,-1.747
+palm_oil,30,Dec 2024,ML + News-L,0.0
+crude_oil,10,Jan 2024,Mix,1.401
+crude_oil,10,Jan 2024,All history,0.0
+crude_oil,10,Jan 2024,ML (no news),-1.095
+crude_oil,10,Jan 2024,ML + News-H,-2.223
+crude_oil,10,Jan 2024,ML + News-L,2.219
+crude_oil,10,Feb 2024,Mix,1.442
+crude_oil,10,Feb 2024,All history,0.0
+crude_oil,10,Feb 2024,ML (no news),-1.127
+crude_oil,10,Feb 2024,ML + News-H,-2.938
+crude_oil,10,Feb 2024,ML + News-L,1.399
+crude_oil,10,Mar 2024,Mix,1.487
+crude_oil,10,Mar 2024,All history,0.0
+crude_oil,10,Mar 2024,ML (no news),-1.162
+crude_oil,10,Mar 2024,ML + News-H,-3.03
+crude_oil,10,Mar 2024,ML + News-L,1.113
+crude_oil,10,Apr 2024,Mix,1.537
+crude_oil,10,Apr 2024,All history,0.0
+crude_oil,10,Apr 2024,ML (no news),-1.201
+crude_oil,10,Apr 2024,ML + News-H,-3.132
+crude_oil,10,Apr 2024,ML + News-L,1.15
+crude_oil,10,May 2024,Mix,1.593
+crude_oil,10,May 2024,All history,0.0
+crude_oil,10,May 2024,ML (no news),-1.245
+crude_oil,10,May 2024,ML + News-H,-3.246
+crude_oil,10,May 2024,ML + News-L,2.115
+crude_oil,10,Jun 2024,Mix,1.649
+crude_oil,10,Jun 2024,All history,0.0
+crude_oil,10,Jun 2024,ML (no news),-1.045
+crude_oil,10,Jun 2024,ML + News-H,-3.346
+crude_oil,10,Jun 2024,ML + News-L,2.807
+crude_oil,10,Jul 2024,Mix,1.709
+crude_oil,10,Jul 2024,All history,0.0
+crude_oil,10,Jul 2024,ML (no news),-1.082
+crude_oil,10,Jul 2024,ML + News-H,-3.467
+crude_oil,10,Jul 2024,ML + News-L,3.044
+crude_oil,10,Aug 2024,Mix,3.145
+crude_oil,10,Aug 2024,All history,0.0
+crude_oil,10,Aug 2024,ML (no news),-1.124
+crude_oil,10,Aug 2024,ML + News-H,-3.601
+crude_oil,10,Aug 2024,ML + News-L,3.162
+crude_oil,10,Sep 2024,Mix,3.263
+crude_oil,10,Sep 2024,All history,0.0
+crude_oil,10,Sep 2024,ML (no news),-1.166
+crude_oil,10,Sep 2024,ML + News-H,-3.736
+crude_oil,10,Sep 2024,ML + News-L,3.28
+crude_oil,10,Oct 2024,Mix,3.381
+crude_oil,10,Oct 2024,All history,0.0
+crude_oil,10,Oct 2024,ML (no news),-1.209
+crude_oil,10,Oct 2024,ML + News-H,-3.871
+crude_oil,10,Oct 2024,ML + News-L,3.399
+crude_oil,10,Nov 2024,Mix,3.782
+crude_oil,10,Nov 2024,All history,0.0
+crude_oil,10,Nov 2024,ML (no news),-1.255
+crude_oil,10,Nov 2024,ML + News-H,-4.019
+crude_oil,10,Nov 2024,ML + News-L,3.529
+crude_oil,10,Dec 2024,Mix,3.929
+crude_oil,10,Dec 2024,All history,0.0
+crude_oil,10,Dec 2024,ML (no news),-1.304
+crude_oil,10,Dec 2024,ML + News-H,-4.175
+crude_oil,10,Dec 2024,ML + News-L,2.933
+crude_oil,20,Jan 2024,Mix,0.635
+crude_oil,20,Jan 2024,All history,0.0
+crude_oil,20,Jan 2024,ML (no news),-0.311
+crude_oil,20,Jan 2024,ML + News-H,-2.12
+crude_oil,20,Jan 2024,ML + News-L,0.127
+crude_oil,20,Feb 2024,Mix,0.654
+crude_oil,20,Feb 2024,All history,0.0
+crude_oil,20,Feb 2024,ML (no news),-0.32
+crude_oil,20,Feb 2024,ML + News-H,-2.433
+crude_oil,20,Feb 2024,ML + News-L,-0.791
+crude_oil,20,Mar 2024,Mix,0.674
+crude_oil,20,Mar 2024,All history,0.0
+crude_oil,20,Mar 2024,ML (no news),-0.33
+crude_oil,20,Mar 2024,ML + News-H,-2.509
+crude_oil,20,Mar 2024,ML + News-L,-0.816
+crude_oil,20,Apr 2024,Mix,0.697
+crude_oil,20,Apr 2024,All history,0.0
+crude_oil,20,Apr 2024,ML (no news),-0.341
+crude_oil,20,Apr 2024,ML + News-H,-2.593
+crude_oil,20,Apr 2024,ML + News-L,-0.843
+crude_oil,20,May 2024,Mix,0.722
+crude_oil,20,May 2024,All history,0.0
+crude_oil,20,May 2024,ML (no news),-0.354
+crude_oil,20,May 2024,ML + News-H,-2.688
+crude_oil,20,May 2024,ML + News-L,-0.198
+crude_oil,20,Jun 2024,Mix,0.748
+crude_oil,20,Jun 2024,All history,0.0
+crude_oil,20,Jun 2024,ML (no news),-0.264
+crude_oil,20,Jun 2024,ML + News-H,-2.783
+crude_oil,20,Jun 2024,ML + News-L,-0.103
+crude_oil,20,Jul 2024,Mix,0.775
+crude_oil,20,Jul 2024,All history,0.0
+crude_oil,20,Jul 2024,ML (no news),-0.274
+crude_oil,20,Jul 2024,ML + News-H,-2.883
+crude_oil,20,Jul 2024,ML + News-L,-0.107
+crude_oil,20,Aug 2024,Mix,0.805
+crude_oil,20,Aug 2024,All history,0.0
+crude_oil,20,Aug 2024,ML (no news),-0.284
+crude_oil,20,Aug 2024,ML + News-H,-2.995
+crude_oil,20,Aug 2024,ML + News-L,-0.111
+crude_oil,20,Sep 2024,Mix,0.835
+crude_oil,20,Sep 2024,All history,0.0
+crude_oil,20,Sep 2024,ML (no news),-0.295
+crude_oil,20,Sep 2024,ML + News-H,-3.107
+crude_oil,20,Sep 2024,ML + News-L,-0.115
+crude_oil,20,Oct 2024,Mix,0.865
+crude_oil,20,Oct 2024,All history,0.0
+crude_oil,20,Oct 2024,ML (no news),-0.306
+crude_oil,20,Oct 2024,ML + News-H,-3.219
+crude_oil,20,Oct 2024,ML + News-L,-0.119
+crude_oil,20,Nov 2024,Mix,0.898
+crude_oil,20,Nov 2024,All history,0.0
+crude_oil,20,Nov 2024,ML (no news),-0.317
+crude_oil,20,Nov 2024,ML + News-H,-3.343
+crude_oil,20,Nov 2024,ML + News-L,-0.124
+crude_oil,20,Dec 2024,Mix,0.933
+crude_oil,20,Dec 2024,All history,0.0
+crude_oil,20,Dec 2024,ML (no news),-0.33
+crude_oil,20,Dec 2024,ML + News-H,-3.472
+crude_oil,20,Dec 2024,ML + News-L,-0.445
+crude_oil,30,Jan 2024,Mix,0.0
+crude_oil,30,Jan 2024,All history,0.0
+crude_oil,30,Jan 2024,ML (no news),-0.075
+crude_oil,30,Jan 2024,ML + News-H,-1.043
+crude_oil,30,Jan 2024,ML + News-L,0.144
+crude_oil,30,Feb 2024,Mix,0.0
+crude_oil,30,Feb 2024,All history,0.0
+crude_oil,30,Feb 2024,ML (no news),-0.078
+crude_oil,30,Feb 2024,ML + News-H,-1.073
+crude_oil,30,Feb 2024,ML + News-L,0.148
+crude_oil,30,Mar 2024,Mix,0.0
+crude_oil,30,Mar 2024,All history,0.0
+crude_oil,30,Mar 2024,ML (no news),-0.08
+crude_oil,30,Mar 2024,ML + News-H,-1.107
+crude_oil,30,Mar 2024,ML + News-L,0.153
+crude_oil,30,Apr 2024,Mix,0.0
+crude_oil,30,Apr 2024,All history,0.0
+crude_oil,30,Apr 2024,ML (no news),-0.083
+crude_oil,30,Apr 2024,ML + News-H,-1.144
+crude_oil,30,Apr 2024,ML + News-L,0.158
+crude_oil,30,May 2024,Mix,0.0
+crude_oil,30,May 2024,All history,0.0
+crude_oil,30,May 2024,ML (no news),-0.086
+crude_oil,30,May 2024,ML + News-H,-1.186
+crude_oil,30,May 2024,ML + News-L,0.164
+crude_oil,30,Jun 2024,Mix,0.0
+crude_oil,30,Jun 2024,All history,0.0
+crude_oil,30,Jun 2024,ML (no news),0.101
+crude_oil,30,Jun 2024,ML + News-H,-1.227
+crude_oil,30,Jun 2024,ML + News-L,0.169
+crude_oil,30,Jul 2024,Mix,0.0
+crude_oil,30,Jul 2024,All history,0.0
+crude_oil,30,Jul 2024,ML (no news),0.105
+crude_oil,30,Jul 2024,ML + News-H,-1.272
+crude_oil,30,Jul 2024,ML + News-L,0.176
+crude_oil,30,Aug 2024,Mix,0.0
+crude_oil,30,Aug 2024,All history,0.0
+crude_oil,30,Aug 2024,ML (no news),0.109
+crude_oil,30,Aug 2024,ML + News-H,-1.321
+crude_oil,30,Aug 2024,ML + News-L,0.182
+crude_oil,30,Sep 2024,Mix,0.0
+crude_oil,30,Sep 2024,All history,0.0
+crude_oil,30,Sep 2024,ML (no news),0.113
+crude_oil,30,Sep 2024,ML + News-H,-1.37
+crude_oil,30,Sep 2024,ML + News-L,0.189
+crude_oil,30,Oct 2024,Mix,0.0
+crude_oil,30,Oct 2024,All history,0.0
+crude_oil,30,Oct 2024,ML (no news),0.117
+crude_oil,30,Oct 2024,ML + News-H,-1.42
+crude_oil,30,Oct 2024,ML + News-L,0.196
+crude_oil,30,Nov 2024,Mix,0.0
+crude_oil,30,Nov 2024,All history,0.0
+crude_oil,30,Nov 2024,ML (no news),0.121
+crude_oil,30,Nov 2024,ML + News-H,-1.474
+crude_oil,30,Nov 2024,ML + News-L,0.203
+crude_oil,30,Dec 2024,Mix,0.0
+crude_oil,30,Dec 2024,All history,0.0
+crude_oil,30,Dec 2024,ML (no news),0.126
+crude_oil,30,Dec 2024,ML + News-H,-1.532
+crude_oil,30,Dec 2024,ML + News-L,0.186

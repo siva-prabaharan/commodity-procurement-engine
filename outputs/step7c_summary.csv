@@ -1,0 +1,31 @@
+commodity,storage_pct,candidate,wins_vs_monthly_of_12,avg_saving_pct,lowest_pct,highest_pct
+palm_oil,10,Mix,9,0.68,-2.37,1.66
+palm_oil,10,All history,9,0.03,-2.99,1.01
+palm_oil,10,ML (no news),0,-2.23,-6.37,-0.47
+palm_oil,10,ML + News-H,0,-2.38,-6.66,-0.5
+palm_oil,10,ML + News-L,1,-1.37,-5.13,0.22
+palm_oil,20,Mix,10,-0.04,-0.55,0.22
+palm_oil,20,All history,8,-0.51,-2.47,0.32
+palm_oil,20,ML (no news),0,-3.37,-6.7,-2.12
+palm_oil,20,ML + News-H,0,-3.21,-6.89,-1.87
+palm_oil,20,ML + News-L,9,0.04,-1.26,0.53
+palm_oil,30,Mix,0,0.0,0.0,0.0
+palm_oil,30,All history,0,0.0,0.0,0.0
+palm_oil,30,ML (no news),0,-0.8,-1.67,-0.46
+palm_oil,30,ML + News-H,0,-1.45,-2.41,-1.11
+palm_oil,30,ML + News-L,9,0.79,0.0,1.18
+crude_oil,10,Mix,12,2.36,1.4,3.93
+crude_oil,10,All history,0,0.0,0.0,0.0
+crude_oil,10,ML (no news),0,-1.17,-1.3,-1.04
+crude_oil,10,ML + News-H,0,-3.4,-4.18,-2.22
+crude_oil,10,ML + News-L,12,2.51,1.11,3.53
+crude_oil,20,Mix,12,0.77,0.64,0.93
+crude_oil,20,All history,0,0.0,0.0,0.0
+crude_oil,20,ML (no news),0,-0.31,-0.35,-0.26
+crude_oil,20,ML + News-H,0,-2.85,-3.47,-2.12
+crude_oil,20,ML + News-L,1,-0.3,-0.84,0.13
+crude_oil,30,Mix,0,0.0,0.0,0.0
+crude_oil,30,All history,0,0.0,0.0,0.0
+crude_oil,30,ML (no news),7,0.03,-0.09,0.13
+crude_oil,30,ML + News-H,0,-1.26,-1.53,-1.04
+crude_oil,30,ML + News-L,12,0.17,0.14,0.2

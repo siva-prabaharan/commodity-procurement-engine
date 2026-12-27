@@ -1,0 +1,165 @@
+commodity,storage_pct,rule,avg_saving_pct
+palm_oil,0,Step 4 rule,2.94
+palm_oil,0,Caution 0.25,3.249
+palm_oil,1,Step 4 rule,2.63
+palm_oil,1,Caution 0.25,3.299
+palm_oil,2,Step 4 rule,2.255
+palm_oil,2,Caution 0.25,3.054
+palm_oil,3,Step 4 rule,2.137
+palm_oil,3,Caution 0.25,2.708
+palm_oil,4,Step 4 rule,1.699
+palm_oil,4,Caution 0.25,2.283
+palm_oil,5,Step 4 rule,1.456
+palm_oil,5,Caution 0.25,2.003
+palm_oil,6,Step 4 rule,1.232
+palm_oil,6,Caution 0.25,1.767
+palm_oil,7,Step 4 rule,1.092
+palm_oil,7,Caution 0.25,1.364
+palm_oil,8,Step 4 rule,1.025
+palm_oil,8,Caution 0.25,1.256
+palm_oil,9,Step 4 rule,0.935
+palm_oil,9,Caution 0.25,1.068
+palm_oil,10,Step 4 rule,0.722
+palm_oil,10,Caution 0.25,0.849
+palm_oil,11,Step 4 rule,0.404
+palm_oil,11,Caution 0.25,0.444
+palm_oil,12,Step 4 rule,0.295
+palm_oil,12,Caution 0.25,0.13
+palm_oil,13,Step 4 rule,0.128
+palm_oil,13,Caution 0.25,-0.076
+palm_oil,14,Step 4 rule,-0.141
+palm_oil,14,Caution 0.25,-0.342
+palm_oil,15,Step 4 rule,-0.161
+palm_oil,15,Caution 0.25,-0.586
+palm_oil,16,Step 4 rule,-0.295
+palm_oil,16,Caution 0.25,-0.835
+palm_oil,17,Step 4 rule,-0.627
+palm_oil,17,Caution 0.25,-1.109
+palm_oil,18,Step 4 rule,-1.016
+palm_oil,18,Caution 0.25,-1.02
+palm_oil,19,Step 4 rule,-1.051
+palm_oil,19,Caution 0.25,-0.932
+palm_oil,20,Step 4 rule,-0.954
+palm_oil,20,Caution 0.25,-1.364
+palm_oil,21,Step 4 rule,-1.268
+palm_oil,21,Caution 0.25,-1.468
+palm_oil,22,Step 4 rule,-1.38
+palm_oil,22,Caution 0.25,-1.518
+palm_oil,23,Step 4 rule,-1.322
+palm_oil,23,Caution 0.25,-1.621
+palm_oil,24,Step 4 rule,-1.107
+palm_oil,24,Caution 0.25,-1.939
+palm_oil,25,Step 4 rule,-1.433
+palm_oil,25,Caution 0.25,-2.158
+palm_oil,26,Step 4 rule,-1.307
+palm_oil,26,Caution 0.25,-2.279
+palm_oil,27,Step 4 rule,-1.338
+palm_oil,27,Caution 0.25,-2.141
+palm_oil,28,Step 4 rule,-1.381
+palm_oil,28,Caution 0.25,-2.051
+palm_oil,29,Step 4 rule,-1.416
+palm_oil,29,Caution 0.25,-2.357
+palm_oil,30,Step 4 rule,-1.375
+palm_oil,30,Caution 0.25,-2.346
+palm_oil,31,Step 4 rule,-1.462
+palm_oil,31,Caution 0.25,-2.524
+palm_oil,32,Step 4 rule,-1.485
+palm_oil,32,Caution 0.25,-2.637
+palm_oil,33,Step 4 rule,-1.523
+palm_oil,33,Caution 0.25,-2.412
+palm_oil,34,Step 4 rule,-1.569
+palm_oil,34,Caution 0.25,-2.321
+palm_oil,35,Step 4 rule,-1.49
+palm_oil,35,Caution 0.25,-2.445
+palm_oil,36,Step 4 rule,-1.517
+palm_oil,36,Caution 0.25,-2.316
+palm_oil,37,Step 4 rule,-1.381
+palm_oil,37,Caution 0.25,-2.219
+palm_oil,38,Step 4 rule,-1.386
+palm_oil,38,Caution 0.25,-2.189
+palm_oil,39,Step 4 rule,-1.377
+palm_oil,39,Caution 0.25,-2.069
+palm_oil,40,Step 4 rule,-1.296
+palm_oil,40,Caution 0.25,-2.113
+crude_oil,0,Step 4 rule,1.622
+crude_oil,0,Caution 0.25,0.96
+crude_oil,1,Step 4 rule,1.118
+crude_oil,1,Caution 0.25,0.88
+crude_oil,2,Step 4 rule,1.281
+crude_oil,2,Caution 0.25,0.544
+crude_oil,3,Step 4 rule,0.821
+crude_oil,3,Caution 0.25,0.142
+crude_oil,4,Step 4 rule,0.312
+crude_oil,4,Caution 0.25,-0.305
+crude_oil,5,Step 4 rule,0.04
+crude_oil,5,Caution 0.25,-0.755
+crude_oil,6,Step 4 rule,-0.013
+crude_oil,6,Caution 0.25,-1.207
+crude_oil,7,Step 4 rule,0.064
+crude_oil,7,Caution 0.25,-1.682
+crude_oil,8,Step 4 rule,-0.215
+crude_oil,8,Caution 0.25,-2.126
+crude_oil,9,Step 4 rule,-0.122
+crude_oil,9,Caution 0.25,-2.402
+crude_oil,10,Step 4 rule,-0.006
+crude_oil,10,Caution 0.25,-2.647
+crude_oil,11,Step 4 rule,0.007
+crude_oil,11,Caution 0.25,-2.6
+crude_oil,12,Step 4 rule,-0.235
+crude_oil,12,Caution 0.25,-2.712
+crude_oil,13,Step 4 rule,-0.219
+crude_oil,13,Caution 0.25,-2.582
+crude_oil,14,Step 4 rule,-0.199
+crude_oil,14,Caution 0.25,-2.381
+crude_oil,15,Step 4 rule,-0.035
+crude_oil,15,Caution 0.25,-2.537
+crude_oil,16,Step 4 rule,0.265
+crude_oil,16,Caution 0.25,-2.837
+crude_oil,17,Step 4 rule,0.465
+crude_oil,17,Caution 0.25,-3.303
+crude_oil,18,Step 4 rule,-0.007
+crude_oil,18,Caution 0.25,-3.03
+crude_oil,19,Step 4 rule,-0.084
+crude_oil,19,Caution 0.25,-2.874
+crude_oil,20,Step 4 rule,-0.159
+crude_oil,20,Caution 0.25,-2.286
+crude_oil,21,Step 4 rule,-0.017
+crude_oil,21,Caution 0.25,-1.776
+crude_oil,22,Step 4 rule,0.038
+crude_oil,22,Caution 0.25,-1.901
+crude_oil,23,Step 4 rule,0.271
+crude_oil,23,Caution 0.25,-1.514
+crude_oil,24,Step 4 rule,0.412
+crude_oil,24,Caution 0.25,-1.617
+crude_oil,25,Step 4 rule,0.676
+crude_oil,25,Caution 0.25,-1.695
+crude_oil,26,Step 4 rule,0.622
+crude_oil,26,Caution 0.25,-1.695
+crude_oil,27,Step 4 rule,0.548
+crude_oil,27,Caution 0.25,-1.449
+crude_oil,28,Step 4 rule,0.414
+crude_oil,28,Caution 0.25,-1.114
+crude_oil,29,Step 4 rule,0.259
+crude_oil,29,Caution 0.25,-0.999
+crude_oil,30,Step 4 rule,0.302
+crude_oil,30,Caution 0.25,-1.104
+crude_oil,31,Step 4 rule,0.168
+crude_oil,31,Caution 0.25,-0.482
+crude_oil,32,Step 4 rule,0.079
+crude_oil,32,Caution 0.25,-0.355
+crude_oil,33,Step 4 rule,0.069
+crude_oil,33,Caution 0.25,-0.121
+crude_oil,34,Step 4 rule,0.062
+crude_oil,34,Caution 0.25,-0.088
+crude_oil,35,Step 4 rule,0.055
+crude_oil,35,Caution 0.25,-0.032
+crude_oil,36,Step 4 rule,0.048
+crude_oil,36,Caution 0.25,0.148
+crude_oil,37,Step 4 rule,0.041
+crude_oil,37,Caution 0.25,0.137
+crude_oil,38,Step 4 rule,0.203
+crude_oil,38,Caution 0.25,-0.096
+crude_oil,39,Step 4 rule,0.199
+crude_oil,39,Caution 0.25,-0.184
+crude_oil,40,Step 4 rule,0.227
+crude_oil,40,Caution 0.25,-0.191
