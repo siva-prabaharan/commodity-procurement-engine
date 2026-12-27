@@ -1,0 +1,218 @@
+"""
+FINAL: What should we buy next month?
+
+Uses the final strategy chosen on Dec 28, 2026 ("Mix" + smart rule):
+  - 1 month ahead : ML model A+C (gradient boosting, data from 1980, calibrated range)
+  - 3 and 6 months: history (seasonal history for palm oil, plain history for crude oil)
+  - Smart rule with realistic timing: decide with data up to the latest month,
+    buy in the NEXT month. For each future month, buy its stock now only if the
+    expected price rise (vs the purchase month) beats the cost of storing it
+    until then. Stop at the first month that doesn't pay. Max 6 months of stock.
+
+Built in two parts so the dashboard can reuse it:
+  make_forecasts(as_of)                          slow, run once (a few seconds)
+  recommend(forecast, carrying_cost, stock_held) instant, run on every change
+
+How to run (from the project folder):
+  python src/final_recommendation.py           recommendation + type other carrying costs
+  python src/final_recommendation.py --test    pass test (a few minutes): must match the
+                                               backtest's decisions in every month,
+                                               Jan 2024 - Nov 2026
+"""
+import sys
+from pathlib import Path
+import numpy as np
+import pandas as pd
+from sklearn.ensemble import HistGradientBoostingRegressor
+
+sys.path.insert(0, str(Path(__file__).parent))
+from step3b_forecast_v2 import make_features, logp, prices, DATA_START, QUANTILES
+
+COMMODITIES = ["palm_oil", "crude_oil"]
+HISTORY = {"palm_oil": "seasonal", "crude_oil": "hist"}       # final Mix choice
+NAMES = {"palm_oil": "PALM OIL", "crude_oil": "CRUDE OIL"}
+UNITS = {"palm_oil": "US$ per tonne", "crude_oil": "US$ per barrel"}
+MAX_COVER = 6           # never hold more than 6 months of stock (smart rule)
+MIN_PAST_MISSES = 24    # calibration needs at least 24 past misses
+
+
+# ==== Part 1: forecasts (slow, run once) ==============================================
+def _history_quantiles(commodity, h, date):
+    """History forecast: quantiles of all past h-month changes known by `date`."""
+    y = logp[commodity].shift(-h) - logp[commodity]
+    last_known = date - pd.DateOffset(months=h)
+    known = y.index[(y.index >= DATA_START) & (y.index <= last_known)
+                    & make_features(commodity).notna().all(axis=1) & y.notna()]
+    yk = y.loc[known].values
+    if HISTORY[commodity] == "seasonal":
+        yk = yk[known.month == date.month]          # only changes that started in this calendar month
+    return np.quantile(yk, QUANTILES)
+
+
+def _ml_quantiles(commodity, date):
+    """ML model (option C) 1-month forecast, trained on every outcome known by `date`."""
+    X = make_features(commodity)
+    y = logp[commodity].shift(-1) - logp[commodity]
+    last_known = date - pd.DateOffset(months=1)
+    known = X.index[(X.index >= DATA_START) & (X.index <= last_known)
+                    & X.notna().all(axis=1) & y.notna()]
+    preds = []
+    for q in QUANTILES:
+        m = HistGradientBoostingRegressor(loss="quantile", quantile=q, max_iter=200, learning_rate=0.05,
+                                          max_leaf_nodes=8, min_samples_leaf=20, random_state=0)
+        m.fit(X.loc[known], y.loc[known].values)
+        preds.append(m.predict(X.loc[[date]])[0])
+    return np.sort(preds)
+
+
+def _calibration_shift(commodity, date):
+    """Option A: widen the ML range by the size of its own past misses (from step 3b)."""
+    f = pd.read_csv("outputs/step3b_forecasts.csv", parse_dates=["date"])
+    g = f[(f.commodity == commodity) & (f.horizon == 1)].set_index("date")
+    miss = np.maximum(g["model_C_q10"] - g["actual"], g["actual"] - g["model_C_q90"])
+    past = miss[miss.index <= date - pd.DateOffset(months=1)].dropna().values
+    if len(past) < MIN_PAST_MISSES:
+        return 0.0
+    return float(np.quantile(past, min(1.0, 0.8 * (1 + 1 / len(past)))))
+
+
+def make_forecasts(as_of=None, commodities=COMMODITIES, calibrate=True):
+    """Forecasts for each commodity, made with data up to `as_of` (default: latest month).
+    Returns {commodity: {"date", "price", "q": {horizon: (q10, q50, q90) as log changes}}}."""
+    out = {}
+    for c in commodities:
+        date = pd.Timestamp(as_of) if as_of is not None else logp[c].dropna().index[-1]
+        ml = _ml_quantiles(c, date)
+        if calibrate:
+            s = _calibration_shift(c, date)
+            ml = np.array([ml[0] - s, ml[1], ml[2] + s])
+        out[c] = {"date": date, "price": float(prices.loc[date, c]),
+                  "q": {1: ml, 3: _history_quantiles(c, 3, date), 6: _history_quantiles(c, 6, date)}}
+    return out
+
+
+# ==== Part 2: the decision (instant, run on every change) =============================
+def expected_changes(fc):
+    """The 6 expected % changes (1-6 months ahead) the smart rule needs, from the middle cases.
+    Months 2, 4 and 5 are filled in between the 1, 3 and 6-month forecasts (same as steps 4-7c)."""
+    m = {h: fc["q"][h][1] for h in (1, 3, 6)}
+    logs = [m[1], (m[1] + m[3]) / 2, m[3], m[3] + (m[6] - m[3]) / 3, m[3] + 2 * (m[6] - m[3]) / 3, m[6]]
+    return np.exp(np.array(logs)) - 1
+
+
+def recommend(fc, carrying_cost=0.10, stock_held=0.0):
+    """Smart rule for the next purchase. carrying_cost per year (0.10 = 10%), stock_held in months."""
+    ch = expected_changes(fc)
+    per_month = carrying_cost / 12
+    buy_price = fc["price"] * (1 + ch[0])            # expected price in the purchase month
+    rows, cover = [], 1
+    for j in range(1, MAX_COVER):
+        rise = (1 + ch[j]) / (1 + ch[0]) - 1          # future month's price vs purchase month
+        storage = j * per_month                       # cost of storing that month's stock j months
+        worth = rise > storage
+        rows.append(dict(month_ahead=j, expected_rise=rise, storage_cost=storage, buy_now=worth,
+                         net_saving_per_unit=(rise - storage) * buy_price))
+        if not worth:
+            break
+        cover += 1
+    buy = max(0.0, cover - stock_held)
+    buy = min(buy, 12 - stock_held)                   # same limits as the backtest engine
+    if stock_held + buy < 1:
+        buy = 1 - stock_held
+    bought = [r for r in rows if r["buy_now"]]
+    return dict(cover=cover, buy=buy, buy_price=buy_price, table=rows,
+                expected_saving=sum(r["net_saving_per_unit"] for r in bought))
+
+
+# ==== Printing =========================================================================
+def report(c, fc, carrying_cost, stock_held):
+    r = recommend(fc, carrying_cost, stock_held)
+    d = fc["date"]
+    buy_month = (d + pd.DateOffset(months=1)).strftime("%b %Y")
+    p = fc["price"]
+    lines = [f"\n{NAMES[c]} - purchase in {buy_month} (data up to {d:%b %Y}, carrying cost "
+             f"{carrying_cost * 100:g}% a year, stock held {stock_held:g} months)",
+             f"\n  Price forecast ({UNITS[c]})",
+             f"    Latest price ({d:%b %Y}): {p:>12,.1f}"]
+    for h, label in [(1, "1 month ahead "), (3, "3 months ahead"), (6, "6 months ahead")]:
+        lo, mid, hi = (p * np.exp(v) for v in fc["q"][h])
+        lines.append(f"    {label}:  low {lo:>9,.1f}   middle {mid:>9,.1f}   high {hi:>9,.1f}")
+    lines.append(f"\n  Buy-ahead check (vs the purchase month's expected price of {r['buy_price']:,.1f})")
+    lines.append("    Month   Expected rise   Storage cost   Net per unit   Buy now?")
+    for t in r["table"]:
+        lines.append(f"     +{t['month_ahead']}       {t['expected_rise'] * 100:+6.2f}%        "
+                     f"{t['storage_cost'] * 100:5.2f}%      {t['net_saving_per_unit']:+8.2f}     "
+                     f"{'YES' if t['buy_now'] else 'NO -> stop'}")
+    extra = r["cover"] - 1
+    if extra == 0:
+        lines.append(f"\n  RECOMMENDATION: buy {r['buy']:g} month(s) of stock - just {buy_month}'s need, no buying ahead.")
+        lines.append("  (Next month's expected rise does not cover its storage cost.)")
+    else:
+        lines.append(f"\n  RECOMMENDATION: hold {r['cover']} months of stock -> buy {r['buy']:g} month(s) now "
+                     f"({buy_month}'s need + {extra} month(s) ahead).")
+        lines.append(f"  Expected saving from buying ahead: about {r['expected_saving']:,.2f} {UNITS[c].split(' per ')[0]}"
+                     f" per {UNITS[c].split(' per ')[1]} of monthly need.")
+    print("\n".join(lines))
+
+
+# ==== Pass test ========================================================================
+def pass_test():
+    """Fixed BEFORE running: for every purchase month Jan 2024 - Nov 2026, the months of stock
+    this script targets (carrying cost 10%) must equal the step 7c backtest's (Mix). Any mismatch = bug."""
+    from joblib import Parallel, delayed
+    f = pd.read_csv("outputs/step3b_forecasts.csv", parse_dates=["date"])
+    origins = pd.date_range("2023-12-01", "2026-10-01", freq="MS")   # decide here, buy next month
+
+    def backtest_cover(c, date):          # exactly the step 7c smart rule on step 3b forecasts
+        g = f[(f.commodity == c) & (f.date == date)].set_index("horizon")
+        h = HISTORY[c]
+        t = {1: g.loc[1, "model_AC_q50"], 3: g.loc[3, f"{h}_q50"], 6: g.loc[6, f"{h}_q50"]}
+        row = np.exp([t[1], (t[1] + t[3]) / 2, t[3], t[3] + (t[6] - t[3]) / 3,
+                      t[3] + 2 * (t[6] - t[3]) / 3, t[6]]) - 1
+        cover = 1
+        for j in range(1, MAX_COVER):
+            if (1 + row[j]) / (1 + row[0]) - 1 <= j * 0.10 / 12:
+                break
+            cover += 1
+        return cover
+
+    def one(c, date):
+        fc = make_forecasts(date, [c], calibrate=False)[c]
+        return dict(commodity=c, buy_month=(date + pd.DateOffset(months=1)).strftime("%b %Y"),
+                    script=recommend(fc, 0.10, 0.0)["cover"], backtest=backtest_cover(c, date))
+
+    print(f"Checking {len(origins) * 2} purchase months (retrains the ML each month; a few minutes)...")
+    res = pd.DataFrame(Parallel(n_jobs=-1)(delayed(one)(c, d) for c in COMMODITIES for d in origins))
+    res["match"] = res.script == res.backtest
+    for c in COMMODITIES:
+        g = res[res.commodity == c]
+        print(f"  {NAMES[c]:9s}: {g.match.sum()} of {len(g)} months match; months bought ahead: "
+              f"script {int((g.script > 1).sum())}, backtest {int((g.backtest > 1).sum())}")
+    bad = res[~res.match]
+    if len(bad):
+        print("\nMISMATCHES:\n" + bad.to_string(index=False))
+    print(f"\nPASS TEST: {'PASSED' if bad.empty else 'FAILED'} ({res.match.sum()} of {len(res)} months match)")
+    res.to_csv("outputs/final_pass_test.csv", index=False)
+    print("Saved: outputs/final_pass_test.csv")
+
+
+# ==== Main ============================================================================
+if __name__ == "__main__":
+    if "--test" in sys.argv:
+        pass_test()
+        sys.exit()
+    print("Making forecasts (trains the ML model on all data, a few seconds)...")
+    forecasts = make_forecasts()
+    cost, stock = 0.10, 0.0
+    while True:
+        for c in COMMODITIES:
+            report(c, forecasts[c], cost, stock)
+        answer = input("\nType a carrying cost % and optionally stock held in months (e.g. '20' or '20 1'),"
+                       " or press Enter to quit: ").split()
+        if not answer:
+            break
+        try:
+            cost = float(answer[0]) / 100
+            stock = float(answer[1]) if len(answer) > 1 else 0.0
+        except ValueError:
+            print("Please type numbers, e.g. 15 or 15 2")
