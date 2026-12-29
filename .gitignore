@@ -14,3 +14,4 @@ Thumbs.db
 # Secrets (never upload)
 .env
 *.key
+.streamlit/secrets.toml
