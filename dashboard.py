@@ -40,7 +40,7 @@ html, body, .stApp, .stApp p, .stApp label, .stApp input, .stApp button, .stApp 
 [data-testid="stIconMaterial"] {{ font-family: "Material Symbols Rounded" !important; }}
 .stApp {{ background: {PAPER}; color: {INK}; }}
 #MainMenu, footer, [data-testid="stStatusWidget"] {{ visibility: hidden; }}
-.block-container {{ padding-top: 1.6rem; max-width: 1180px; }}
+.block-container {{ padding-top: 4.5rem; max-width: 1180px; }}
 [data-testid="stSidebar"] {{ background: #FFFFFF; border-right: 1px solid {LINE}; }}
 h1, h2, h3 {{ font-family: {FONT}; color: {INK}; letter-spacing: -0.01em; }}
 
