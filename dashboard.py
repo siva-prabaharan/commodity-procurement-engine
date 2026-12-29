@@ -231,10 +231,10 @@ st.markdown(f"""<div class="topbar"><div><h1>Procurement Timing Engine</h1>
 if st.session_state.get("saved_msg"):
     st.success(st.session_state.pop("saved_msg"))
 if what_if is not None:
-    w1, w2 = st.columns([5, 1])
+    w1, w2 = st.columns([4, 1.4])
     w1.info(f"Showing a what-if for {next_month:%B %Y}: palm oil {what_if[1]:,.0f}, crude oil {what_if[2]:,.1f}, "
             f"soybean oil {what_if[3]:,.0f}.")
-    if w2.button("Back to real data", width="stretch"):
+    if w2.button("Show real data", width="stretch"):
         st.session_state["what_if"] = None
         st.rerun()
 
