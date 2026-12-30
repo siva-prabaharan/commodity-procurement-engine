@@ -25,7 +25,11 @@ Monthly prices ──► Forecast (low / middle / high) ──► Buying rule �
                                                        cost of storing it
 ```
 
-1. **Forecast.** A gradient-boosting model (scikit-learn, quantile loss, 14 price signals, trained on data since 1980) forecasts next month. For 3 and 6 months ahead, price history was more accurate in testing, so it is used there (seasonal history for palm oil, all months for crude oil). Ranges are calibrated so that about 8 in 10 outcomes land inside.
+1. **Forecast** a low, middle and high case (10th, 50th and 90th percentiles) for 1, 3 and 6 months ahead:
+   - **Next month: machine learning.** A gradient-boosting model (scikit-learn, quantile loss) learns from 14 price signals: recent changes over 1 to 12 months, price vs its 12- and 36-month average, recent volatility, the other commodity's changes, the gap to soybean oil (a substitute), and the calendar month. It is trained on every month since 1980 and retrained monthly. Its range is then widened by the size of its own past misses (calibration), so that about 8 in 10 outcomes land inside.
+   - **3 and 6 months: price history**, which was more accurate than ML at these horizons in testing. Take every past 3-month (or 6-month) price change since 1980, sort them, and read off the 10th, 50th and 90th percentiles; apply them to today's price. For palm oil, only changes that started in the same calendar month are used, because palm oil has harvest seasons; crude oil uses all months.
+   - *Example:* palm oil was $1,086 in November 2026. Past November-to-February changes give a low case of −9.3%, a middle of +4.3% and a high of +13.2%, so the 3-month forecast is $985 / $1,133 / $1,229.
+   - Months 2, 4 and 5 ahead are filled in between the 1, 3 and 6-month forecasts.
 2. **Decide.** For each future month, buy its stock now only if the expected price rise beats the cost of storing it until then. Stop at the first month that doesn't pay; hold at most 6 months.
 3. **Test honestly.** Walk-forward backtest, retrained every month, deciding with last month's data and buying at this month's price. Every pass test was fixed before running.
 
