@@ -18,7 +18,7 @@ their monthly attention moves together, correlation of at least 0.7 for BOTH
 commodities over Oct 2019 - Nov 2026.
 
 How to run (from the project folder):
-  python src/step7_news_signals.py
+  python src/experiments/step7_news_signals.py
 """
 import glob
 import numpy as np

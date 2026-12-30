@@ -22,7 +22,7 @@ Pass test (approved Dec 28, 2026): a news version passes only if, at BOTH 3 and 
 months ahead, it has a lower pinball loss than history AND coverage of 75-85%.
 
 How to run (from the project folder, after steps 3b and 7). Takes a few minutes:
-  python src/step7b_news_ml_test.py
+  python src/experiments/step7b_news_ml_test.py
 """
 import numpy as np
 import pandas as pd

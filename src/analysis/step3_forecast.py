@@ -20,7 +20,7 @@ The rule that keeps this honest (walk-forward):
   never sees the future.
 
 How to run (from the project folder):
-  python src/step3_forecast.py
+  python src/analysis/step3_forecast.py
 """
 import numpy as np
 import pandas as pd

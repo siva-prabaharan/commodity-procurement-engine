@@ -19,14 +19,14 @@ Rule fixed before running: keep the Mix unless another version has a higher
 average saving AND beats the Mix in at least 8 of 12 start months at 10% storage.
 
 How to run (from the project folder, after steps 3b and 6):
-  python src/step6b_forecast_source_check.py
+  python src/analysis/step6b_forecast_source_check.py
 """
 import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 from procure import backtest, buy_every_month
 
 MAX_COVER = 6

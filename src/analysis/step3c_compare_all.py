@@ -25,7 +25,7 @@ already punishes ranges that are too narrow or too wide, so no coverage filter
 is needed. Coverage is still printed so you can check it.
 
 How to run (from the project folder, after steps 3 and 3b):
-  python src/step3c_compare_all.py
+  python src/analysis/step3c_compare_all.py
 """
 import numpy as np
 import pandas as pd

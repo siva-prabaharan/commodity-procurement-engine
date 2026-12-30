@@ -22,7 +22,7 @@ Success test, fixed BEFORE looking at results:
     (b) has coverage between 75% and 85%.
 
 How to run (from the project folder). Takes a few minutes:
-  python src/step3b_forecast_v2.py
+  python src/analysis/step3b_forecast_v2.py
 """
 import numpy as np
 import pandas as pd

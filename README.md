@@ -57,6 +57,8 @@ Backtest 2010 to Nov 2026, realistic timing, averaged over 12 different start mo
 
 ## Repository map
 
+Folders match the three groups: `src/` holds the final tool and the shared engine, `src/analysis/` the work behind the results, `src/experiments/` what was tested and not adopted.
+
 **1. The final tool**
 
 | Path | What it does |
@@ -69,23 +71,23 @@ Backtest 2010 to Nov 2026, realistic timing, averaged over 12 different start mo
 
 | Path | What it does |
 | --- | --- |
-| `src/procure.py` | Backtest engine: monthly stock, oldest-first use, carrying cost, scoring |
-| `src/step2_run_baselines.py` | Four fixed buying habits (monthly, 3, 6, 12 months ahead) |
-| `src/step3_forecast.py` | First forecasts, retrained yearly (the ML model was overconfident) |
-| `src/step3b_forecast_v2.py` | Monthly walk-forward: history benchmarks, ML with more data and calibration |
-| `src/step3c_compare_all.py` | All ML variants compared; best forecaster per commodity and horizon |
-| `src/step4_smart_rule.py` | The buying rule and the perfect-foresight yardstick |
-| `src/step5_robustness.py` | 12 start months and the carrying-cost break-even |
-| `src/step6_realistic_timing.py` | Re-test with realistic timing (decide last month, buy this month) |
-| `src/step6b_forecast_source_check.py` | Mix of ML and history vs history only vs ML only |
+| `src/procure.py` | Shared backtest engine (used by the analysis and experiment scripts): monthly stock, oldest-first use, carrying cost, scoring |
+| `src/analysis/step2_run_baselines.py` | Four fixed buying habits (monthly, 3, 6, 12 months ahead) |
+| `src/analysis/step3_forecast.py` | First forecasts, retrained yearly (the ML model was overconfident) |
+| `src/analysis/step3b_forecast_v2.py` | Monthly walk-forward: history benchmarks, ML with more data and calibration |
+| `src/analysis/step3c_compare_all.py` | All ML variants compared; best forecaster per commodity and horizon |
+| `src/analysis/step4_smart_rule.py` | The buying rule and the perfect-foresight yardstick |
+| `src/analysis/step5_robustness.py` | 12 start months and the carrying-cost break-even |
+| `src/analysis/step6_realistic_timing.py` | Re-test with realistic timing (decide last month, buy this month) |
+| `src/analysis/step6b_forecast_source_check.py` | Mix of ML and history vs history only vs ML only |
 
 **3. Tested but not adopted**
 
 | Path | What was tested | Outcome |
 | --- | --- | --- |
-| `src/step4b_protection.py` | A cautious rule that leans toward the high-price case | Passed 0 of 12 start-month tests under realistic timing |
-| `src/step7_news_signals.py`, `sql/` | News attention from GDELT, 2015 to 2026 (BigQuery SQL) | Worked as a signal (it caught the 2022 export ban and the 2023 OPEC+ cut); feeds the test below |
-| `src/step7b_news_ml_test.py`, `src/step7c_news_savings_check.py` | News signals inside the ML model | Missed the pre-set forecasting test and did not improve savings |
+| `src/experiments/step4b_protection.py` | A cautious rule that leans toward the high-price case | Passed 0 of 12 start-month tests under realistic timing |
+| `src/experiments/step7_news_signals.py`, `sql/` | News attention from GDELT, 2015 to 2026 (BigQuery SQL) | Worked as a signal (it caught the 2022 export ban and the 2023 OPEC+ cut); feeds the test below |
+| `src/experiments/step7b_news_ml_test.py`, `src/experiments/step7c_news_savings_check.py` | News signals inside the ML model | Missed the pre-set forecasting test and did not improve savings |
 
 ## How to run
 
@@ -96,7 +98,7 @@ python src/final_recommendation.py           # recommendation in the terminal
 streamlit run dashboard.py                   # dashboard at localhost:8501
 ```
 
-Each step script can be run on its own from the project folder (for example `python src/step6_realistic_timing.py`).
+Each step script can be run on its own from the project folder (for example `python src/analysis/step6_realistic_timing.py`).
 
 **Monthly update:** add the new month on the dashboard (*Save*), or add one line to `data/prices_monthly.csv` (`date,palm_oil,crude_oil,soybean_oil`). The model retrains on the new data automatically.
 

@@ -23,14 +23,14 @@ Pass test (fixed before running):
   cost is lower than buying every month.
 
 How to run (from the project folder, after step 3b):
-  python src/step4_smart_rule.py
+  python src/analysis/step4_smart_rule.py
 """
 import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 from procure import backtest, buy_every_month, buy_ahead, score
 
 MAX_COVER = 6

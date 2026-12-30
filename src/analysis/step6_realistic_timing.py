@@ -27,14 +27,14 @@ Same tests as step 5, now under realistic timing:
      with at most 0.5% extra cost in at least 8 of 12 runs?
 
 How to run (from the project folder, after step 3b; replace procure.py first):
-  python src/step6_realistic_timing.py
+  python src/analysis/step6_realistic_timing.py
 """
 import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 from procure import backtest, buy_every_month, score
 
 MAX_COVER = 6

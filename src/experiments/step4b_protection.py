@@ -22,14 +22,14 @@ Pass test (fixed before running), at 20% storage, for each commodity:
   (2) average cost at most 0.5% above buying every month.
 
 How to run (from the project folder, after step 3b):
-  python src/step4b_protection.py
+  python src/experiments/step4b_protection.py
 """
 import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 from procure import backtest, buy_every_month, score
 
 MAX_COVER = 6

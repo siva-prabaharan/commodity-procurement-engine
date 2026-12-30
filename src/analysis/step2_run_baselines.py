@@ -5,13 +5,13 @@ Runs every habit for palm oil and crude oil, at 3 storage costs (10%, 20%, 30%
 a year), and prints a comparison table.
 
 How to run (from the project folder):
-  python src/step2_run_baselines.py
+  python src/analysis/step2_run_baselines.py
 """
 import sys
 from pathlib import Path
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).parent))   # so we can import procure.py
+sys.path.insert(0, str(Path(__file__).parent.parent))   # so we can import procure.py
 from procure import backtest, buy_every_month, buy_ahead, score
 
 prices = pd.read_csv("data/prices_monthly.csv", index_col="date", parse_dates=True)

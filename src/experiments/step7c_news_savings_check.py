@@ -17,14 +17,14 @@ Same smart rule and realistic timing as steps 6 and 6b. Test months Jan 2024 -
 Nov 2026; 12 start months (Jan to Dec 2024); carrying cost 10%, 20%, 30%.
 
 How to run (from the project folder, after steps 3b and 7b):
-  python src/step7c_news_savings_check.py
+  python src/experiments/step7c_news_savings_check.py
 """
 import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 from procure import backtest, buy_every_month
 
 MAX_COVER = 6
